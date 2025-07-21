@@ -152,6 +152,21 @@
 html{scroll-behavior:smooth}
 
 body {
+    scrollbar-gutter: stable both-edges;
+}
+
+body::-webkit-scrollbar {
+  display: contents;
+  opacity: 0;
+  width: 3px;
+  height: 5px;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: var(--blue); 
+  border-radius: 10px;
+}
+
+body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -470,7 +485,7 @@ button:focus,
     position: relative;
     top: 20%;
     transform: translate(-50%);
-    max-width: 836px;
+    max-width: 680px;
 }
 
 .hero-content h2 {
@@ -489,9 +504,24 @@ button:focus,
     margin: 30px 0;
 }
 
+.hero-content button {
+    background-color: var(--blue);
+    color: var(--text-white);
+    font-size: 18px;
+    font-weight: 500;
+    padding: 12px 40px;
+    border-radius: 12px;
+    border: none;
+}
+
 footer {
     background-color: var(--light-bg);
     padding: 92px 0;
+}
+
+footer .banner {
+    background-color: var(--blue);
+    border-radius: 12px;
 }
 
 footer input {
@@ -514,9 +544,9 @@ footer input::placeholder {
     font-weight: 400;
 }
 
-footer .links h6 {
-    font-weight: 700;
-    font-size: 16;
+footer .links h4 {
+    font-weight: 800;
+    font-size: 16px;
     color: #191D23;
 }
 
