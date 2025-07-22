@@ -2,59 +2,8 @@
     *  HandyQServe - CSS Stylesheet
 
 -----------------------------------------------------------------------------------*/
-/* ----------Feature-Detail-Section-start------ */
 
-/* features section wraper */
-.features_section {
 
-}
-
-.features_section .container {
-    max-width: 1370px;
-}
-
-.features_section .features_inner {
-    background-color: var(--bg-white);
-    padding: 70px 0;
-    border-radius: 30px;
-    box-shadow: 0px 4px 30px #EDE9FE;
-}
-
-/* features box block */
-.features_section .features_inner .features_block {
-    max-width: 1170px;
-    margin: 0 auto;
-    padding: 10px;
-}
-
-/* features section box */
-
-.features_section .features_inner .feature_box {
-    width: 100%;
-    background-color: var(--light-purple);
-    border-radius: 12px;
-    text-align: left;
-}
-
-.features_section .features_inner .feature_box .image {
-    position: relative;
-    max-width: 100%;
-}
-
-.features_section .features_inner .feature_box .image img {
-    border-radius: 12px 12px 0 0;
-    max-width: 100%;
-}
-
-.features_section .features_inner .feature_box .text {
-    padding: 30px;
-}
-
-.features_section .features_inner .feature_box .text h4 {
-    font-size: 20px;
-    color: var(--dark-purple);
-    font-weight: 600;
-}
 
 
 
@@ -512,6 +461,20 @@ button:focus,
     padding: 12px 40px;
     border-radius: 12px;
     border: none;
+}
+
+main .about-section h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px; /* 100% */
+    letter-spacing: -2.4px;
+}
+
+main .about-section p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px;
 }
 
 footer {
