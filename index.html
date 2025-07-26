@@ -27,7 +27,7 @@
       <div id="loader"></div>
     </div>
 
-    <div class="container-fluid hero-wrapper d-none">
+    <div class="container-fluid hero-wrapper">
         <div class="row d-flex justify-content-center align-items-start px-3">
             <nav class="navbar navbar-expand-lg navbar-light header-navbar mt-5">
                 <div class="row w-100">
@@ -41,7 +41,7 @@
                             <li><a href="#about">Services</a></li>
                             <li><a href="#contact">Download</a></li>
                             <li class="btn btn-primary rounded-pill request-demo">
-                                <a href="#" class="text-white">Request for Demo</a>
+                                <a href="#" class="text-white">Sign Up</a>
                             </li>
                         </ul>
                     </div>
@@ -50,18 +50,18 @@
         </div>
 
         <div class="container hero-content">
-            <h2 class="text-white">Effortless Cleaning Staff Management for Businesses</h2>
-            <p>Simplify scheduling, tracking, and payroll for your cleaning business.</p>
+            <h2 class="text-white">Effortless Staff Management for Businesses</h2>
+            <p>Simplify scheduling, tracking, and management for your business operations.</p>
 
             <button class="btn btn-primary">Sign up</button>
         </div>
     </div>
 
     <main>
-        <div class="container about-section d-none">
+        <div class="container about-section">
             <div class="d-flex align-items-center justify-content-center flex-column mt-5 mb-5 header">
                 <h1>Experience a new era in management solutions</h1>
-                <p>Simplify scheduling, tracking, and payroll for your cleaning business.</p>
+                <p>Simplify scheduling, tracking, and management for your business operations.</p>
             </div>
 
             <div class="container mt-5">
@@ -71,7 +71,7 @@
                         <div class="card card-1">
                             <div class="card-content">
                                 <h2 class="card-title">Performance & Compliance Monitoring</h2>
-                                <p class="card-text">Evaluate staff efficiency and ensure quality service with our comprehensive monitoring tools.</p>
+                                <p class="card-text">Evaluate staff efficiency and ensure quality service.</p>
                             </div>
                         </div>
                     </div>
@@ -93,7 +93,7 @@
                         <div class="card card-3">
                             <div class="card-content">
                                 <h5 class="card-title">Automated Timesheets &amp; Reporting Systems</h5>
-                                <p class="card-text">Reduce paperwork and ensure accurate reporting with our automated solutions.</p>
+                                <p class="card-text">Reduce paperwork and ensure accurate payment.</p>
                             </div>
                         </div>
                         <div class="card card-4">
@@ -107,7 +107,7 @@
             </div>
         </div>
 
-        <div class="container business-section d-none">
+        <div class="container business-section">
             <div class="row">
                 <div class="col-12">
                     <div class="card card-5">
@@ -126,8 +126,8 @@
         </div>
     </main>
 
-    <footer class="d-none">
-        <div class="container d-none">
+    <footer>
+        <div class="container">
             <div class="row text-white p-4 banner">
                 <div class="col-lg-12 d-flex justify-content-between">
                     <div>
@@ -181,105 +181,6 @@
             </div>
         </div>
     </footer>
-
-
-     <nav class="navbar navbar-expand-lg navbar-light sticky-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="images/countdown-logo.png" alt="Logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-            </div>
-        </div>
-    </nav>
-
-
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-10">
-                <div class="hero-section text-center">
-                    <div class="floating-shapes">
-                        <div class="shape shape-1"></div>
-                        <div class="shape shape-2"></div>
-                    </div>
-                    
-                    <h1>Product Launch Coming Soon</h1>
-                    <p class="event-date">Mark your calendars for <span>August 1, 2025</span></p>
-                    
-                    <div class="countdown-container">
-                        <div class="row justify-content-center">
-                            <div class="col-6 col-md-3">
-                                <div class="countdown-box">
-                                    <div class="countdown-value" id="days">00</div>
-                                    <div class="countdown-label">Days</div>
-                                </div>
-                            </div>
-                            <div class="col-6 col-md-3">
-                                <div class="countdown-box">
-                                    <div class="countdown-value" id="hours">00</div>
-                                    <div class="countdown-label">Hours</div>
-                                </div>
-                            </div>
-                            <div class="col-6 col-md-3">
-                                <div class="countdown-box">
-                                    <div class="countdown-value" id="minutes">00</div>
-                                    <div class="countdown-label">Minutes</div>
-                                </div>
-                            </div>
-                            <div class="col-6 col-md-3">
-                                <div class="countdown-box">
-                                    <div class="countdown-value" id="seconds">00</div>
-                                    <div class="countdown-label">Seconds</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <p class="lead mb-4">We're preparing something amazing. Stay tuned!</p>
-                    <div class="loader"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Countdown Script -->
-    <script>
-        // Set the date we're counting down to
-        const countDownDate = new Date("Aug 1, 2025 00:00:00").getTime();
-        
-        // Update the countdown every 1 second
-        const countdownFunction = setInterval(function() {
-            // Get today's date and time
-            const now = new Date().getTime();
-            
-            // Find the distance between now and the countdown date
-            const distance = countDownDate - now;
-            
-            // Time calculations for days, hours, minutes and seconds
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-            
-            // Output the result
-            document.getElementById("days").innerHTML = days.toString().padStart(2, '0');
-            document.getElementById("hours").innerHTML = hours.toString().padStart(2, '0');
-            document.getElementById("minutes").innerHTML = minutes.toString().padStart(2, '0');
-            document.getElementById("seconds").innerHTML = Math.floor(seconds).toString().padStart(2, '0');
-            
-            // If the countdown is over, show some text
-            if (distance < 0) {
-                clearInterval(countdownFunction);
-                document.getElementById("days").innerHTML = "00";
-                document.getElementById("hours").innerHTML = "00";
-                document.getElementById("minutes").innerHTML = "00";
-                document.getElementById("seconds").innerHTML = "00";
-            }
-        }, 1000);
-    </script>
 
     <!-- Jquery-js-Link -->
     <script src="js/jquery.js"></script>
