@@ -1,7 +1,18 @@
 /*-----------------------------------------------------------------------------------
     *  HandyQServe - CSS Stylesheet
 
+    Author - Akanbi Ebenezer (20th, July, 2025)
 -----------------------------------------------------------------------------------*/
+
+/* Utility classes (Extension) */
+.border-2 {border-width: 2px !important;}
+.border-3 {border-width: 3px !important;}
+
+.gap-1 {gap: 0.725em;}
+.gap-2 {gap: 1em;}
+.gap-3 {gap: 1.25em;}
+
+.bg-blue {background-color: var(--blue);}
 
 
 /* --------Font--------------- */
@@ -243,6 +254,8 @@ button:focus,
     }
 }
 
+
+/* ---------------------------------------------------------------------------------------- */
 /* navigation bar */
 .navbar {
     padding-left: 0;
@@ -273,10 +286,13 @@ button:focus,
     padding: 4px 20px;
     border-radius: 32px;
     border: 0.5px solid #DCDCDC;
-    background: var(--bg-white);
+    background: rgba(225, 231, 237, 0.5);
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
     width: 617px;
 }
+
+/* ---------------------------------------------------------------------------------------- */
+/* Hero Section */
 
 .hero-wrapper {
     height: 685px;
@@ -318,6 +334,11 @@ button:focus,
     border-radius: 12px;
     border: none;
 }
+
+/* End Hero Section */
+
+/* ---------------------------------------------------------------------------------------- */
+/* Begin About Section */
 
 main .about-section {
     margin: 6rem auto;
@@ -447,10 +468,32 @@ main .about-section .card-3, main .about-section .card-4 {
     height: 50%;
 }
 
-main .business-section li {
-    display: inline;
+/* End About Section */
 
+/* ---------------------------------------------------------------------------------------- */
+/* Begin Plan Section */
+
+main .plan-section {
+    background-color: var(--dark-blue);
 }
+
+main .plan-section img {
+    margin-top: -30px;
+}
+
+main .plan-section h1 {
+    line-height: 48px;
+    letter-spacing: -6%;
+}
+
+main .plan-section p {
+    line-height: 26px;
+}
+
+/* End Plan Section */
+
+/* ---------------------------------------------------------------------------------------- */
+/* Begin Footer Section */
 
 footer {
     background-color: var(--light-bg);
