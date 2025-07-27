@@ -549,9 +549,11 @@ main .offerings-section .innovation {
 /* Begin FAQ Section */
 
 main .faq .accordion {
+    align-self: center;
   padding-top: 10px;
   padding-bottom: 6px;
-  border-bottom: 1px solid #ddd;
+  margin: 0 auto 3em;
+  max-width: 80%;
 }
 
 main .faq .card {
@@ -630,6 +632,39 @@ main .faq .accordion-closed {
   display: none;
 }
 
+/* End Faq Section */
+
+/* ---------------------------------------------------------------------------------------- */
+/* Begin Download Section */
+main .download-section .card {
+    background-color: #F9FAFB;
+    background-size: auto;
+    background-image: url('../images/mobile-dashboard.png');
+    background-repeat: no-repeat;
+    background-position: top 20px right 0px;
+    border-radius: 16px;
+    padding: 3rem;
+}
+
+main .download-section .card-content {
+    max-width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+main .download-section h2 {
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -3px;
+    font-weight: 600;
+}
+
+main .download-section p {
+    font-size: 16px;
+    line-height: 24px;
+}
+
 
 /* ---------------------------------------------------------------------------------------- */
 /* Begin Footer Section */
@@ -642,6 +677,7 @@ main .faq .accordion-closed {
     cursor: pointer;
     transition: .4s all;
     opacity: 0;
+    z-index: 9999;
 }
 
 .scroll_to_top:hover {
