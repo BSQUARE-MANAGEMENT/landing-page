@@ -93,6 +93,7 @@
 :root {
     --text-blue: #2584F8;
     --blue: #2B64F6;
+    --light-blue: #F0F5F8;
     --dark-blue: #071422;
     --body-text: #000000;
     --text-white: #ffffff;
@@ -101,6 +102,7 @@
     --light-bg: #F6F9FF;
     --dark-bg: #303030;
     --dark-gray: #2F2F2F;
+    --icon-gray: #28303F;
     --border-color: #EDEDED;
 }
 
@@ -434,7 +436,6 @@ main .about-section .card-4 .card-content p {
 
 main .about-section .card-3 {
     background-size: auto;
-    background-position: center;
     background-image: url('../images/golder-star.png');
     background-repeat: no-repeat;
     background-position: top 60px right 0px;
@@ -443,7 +444,6 @@ main .about-section .card-3 {
 
 main .about-section .card-4 {
     background-size: auto;
-    background-position: center;
     background-image: url('../images/smart-scheduling.png');
     background-repeat: no-repeat;
     background-position: top 60px right 0px;
@@ -493,7 +493,160 @@ main .plan-section p {
 /* End Plan Section */
 
 /* ---------------------------------------------------------------------------------------- */
+/* Begin Offerings Section */
+
+main .offerings-section {
+    padding-top: 5em;
+    padding-bottom: 5em;
+}
+
+main .offerings-section h1 {
+    font-size: 120px;
+    line-height: 127px;
+    letter-spacing: -10px;
+    max-width: 50%;
+}
+
+main .offerings-section h2 {
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -3px;
+    font-weight: 600;
+}
+
+main .offerings-section p {
+    font-size: 18px;
+}
+
+main .offerings-section .card {
+    border: none !important;
+}
+
+main .offerings-section .accessibility {
+    justify-content: flex-end;
+    background-color: var(--light-blue);
+    background-size: auto;
+    background-image: url('../images/accessibility.png');
+    background-repeat: no-repeat;
+    background-position: top 0px right 0px;
+    border-radius: 16px;
+    padding: 3rem;
+}
+
+main .offerings-section .innovation {
+    background-color: var(--light-blue);
+    background-size: auto;
+    background-image: url('../images/innovation.png');
+    background-repeat: no-repeat;
+    background-position: top 20px right 0px;
+    border-radius: 16px;
+    padding: 3rem;
+}
+
+/* End Offerings Section */
+
+/* ---------------------------------------------------------------------------------------- */
+/* Begin FAQ Section */
+
+main .faq .accordion {
+  padding-top: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+main .faq .card {
+    border-radius: 18px;
+    border: none !important;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);;
+}
+
+main .faq .accordion-button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+main .faq .card-header {
+    background-color: var(--bg-white) !important;
+}
+
+main .faq .card-header .title {
+  font-size: 14px;
+  line-height: 25px;
+  color: #272727;
+}
+
+main .faq .card-body {
+    max-width: 80%;
+}
+
+main .faq .card-body p {
+    color: #707070;
+}
+
+main .faq .card-header .icon {
+  fill: var(--icon-gray);
+  width: 16px;
+  height: 16px;
+  margin-left: 8px;
+  transition: transform 0.3s ease-in-out;
+}
+
+main .faq .card-header .icon-rect {
+  transition: transform 0.3s ease;
+}
+
+main .faq .card-header .rotate-0 {
+    transform: rotate(0deg);
+}
+
+main .faq .card-header .rotate-180 {
+  transform: rotate(180deg);
+}
+
+/* Slide-up animation */
+@keyframes slideUp {
+  0% {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+main .faq .accordion-open {
+  animation: slideUp 0.5s ease-in-out forwards;
+}
+
+main .faq .accordion-closed {
+  display: none;
+}
+
+
+/* ---------------------------------------------------------------------------------------- */
 /* Begin Footer Section */
+
+/* footer go top button */
+.scroll_to_top {
+    position: fixed;
+    right: 30px;
+    bottom: 75px;
+    cursor: pointer;
+    transition: .4s all;
+    opacity: 0;
+}
+
+.scroll_to_top:hover {
+    bottom: 80px;
+}
 
 footer {
     background-color: var(--light-bg);

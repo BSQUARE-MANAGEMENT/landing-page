@@ -14,32 +14,9 @@ $(document).ready(function() {
 }
 )
 
-
-// All Slider Js
-
-$('#frmae_slider').owlCarousel({
-    loop:true,
-    margin:10,
-    autoplay: true,
-    smartSpeed: 1500,
-    nav:false,
-    dots: true, 
-    responsive:{
-        0:{
-            items:1
-        },
-        600:{
-            items:1
-        },
-        1000:{
-            items:1
-        }
-    }
-})
-
 // Scrool-top
 $(document).ready(function() {
-  var toTop = $('.go_top');
+  var toTop = $('.scroll_to_top');
   toTop.on('click', function() {
     $('html, body').animate({scrollTop: $('html, body').offset().top,}, 400);
   });
@@ -60,21 +37,54 @@ $(document).ready(function() {
 
 });
 
-// Fix Header Js
-$(window).scroll(function(){
-  if ($(window).scrollTop() >= 250) {
-      $('header').addClass('fix_style');
-  }
-  else {
-      $('header').removeClass('fix_style');
-  }
-  if ($(window).scrollTop() >= 260) {
-      $('header').addClass('fixed');
-  }
-  else {
-      $('header').removeClass('fixed');
-  }
+// Faq Accordion
+// $(document).ready(function () {
+//   // Handling the toggle action with jQuery
+//   $('#accordion .accordion-button').on('click', function () {
+//     var $button = $(this);
+//     var $content = $button.closest('.card').find('.collapse');
+//     var $iconRects = $button.find('.icon-rect');
+
+//     // Toggle collapse visibility
+//     $content.collapse('toggle');
+
+//     // Toggle icon rotation
+//     if ($content.hasClass('show')) {
+//       // If content is open, rotate the icon
+//       $iconRects.eq(0).addClass('rotate-180');
+//       $iconRects.eq(1).removeClass('rotate-180');
+//     } else {
+//       // If content is closed, reset the icon
+//       $iconRects.eq(0).removeClass('rotate-180');
+//       $iconRects.eq(1).addClass('rotate-180');
+//     }
+//   });
+// });
+
+$(document).ready(function () {
+  $('#accordion .accordion-button').on('click', function () {
+    var $button = $(this);
+    var $content = $button.closest('.card').find('.collapse');
+    var $iconRects = $button.find('.icon-rect');
+
+    // Toggle collapse visibility
+    $content.collapse('toggle');
+
+    // Check if the content is expanded (open)
+    if ($content.hasClass('show')) {
+      // Content is open, rotate the first rect (horizontal line) to 180 degrees
+      $iconRects.eq(0).removeClass('rotate-0').addClass('rotate-180');
+      // Content is open, rotate the second rect (vertical line) to 0 degrees
+      $iconRects.eq(1).removeClass('rotate-180').addClass('rotate-0');
+    } else {
+      // Content is closed, reset the first rect to 0 degrees
+      $iconRects.eq(0).removeClass('rotate-180').addClass('rotate-0');
+      // Content is closed, rotate the second rect to 180 degrees
+      $iconRects.eq(1).removeClass('rotate-0').addClass('rotate-180');
+    }
+  });
 });
+
 
 
 // INITIALIZE AOS
