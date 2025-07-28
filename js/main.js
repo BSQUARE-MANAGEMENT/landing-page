@@ -87,7 +87,11 @@ $(document).ready(function () {
 
 
 
+
 // INITIALIZE AOS
 
-AOS.init();
+AOS.init({
+  duration: 600,
+  easing: 'ease-in-out'
+});
 
