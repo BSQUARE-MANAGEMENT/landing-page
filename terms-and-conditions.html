@@ -29,11 +29,11 @@
         </div>
 
         <div class="container-fluid p-4">
-            <div class="row d-flex justify-content-center align-items-center px-3 gap-2">
-                <nav class="navbar navbar-expand-lg navbar-light header-navbar">
-                    <div class="row w-100">
+            <div class="d-md-flex justify-content-center align-items-center px-md-3 gap-2">
+                <nav class="navbar navbar-expand-lg navbar-dark">
+                    <div class="w-100 header-navbar">
                         <div class="col-lg-12">
-                            <ul class="nav-links d-flex align-items-center justify-content-between">
+                            <ul class="nav-links d-flex align-items-center justify-content-between gap-3">
                                 <div class="logo">
                                     <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo"></a>
                                 </div>
@@ -47,8 +47,37 @@
                             </ul>
                         </div>
                     </div>
+
+                    <button
+                        class="navbar-toggler btn btn-secondary border-3 border-dark"
+                        data-toggle="collapse"
+                        data-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="true"
+                        aria-label="Toggle navigation"
+                        style="background-color: #505050; border-radius: 12px;"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
                 </nav>
-                <button class="btn btn-secondary border-3 border-dark">
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav d-flex align-items-center">
+                        <li class="nav-item">
+                            <a href="./about.html" class="nav-link">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#faq" class="nav-link">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#download" class="nav-link">Download</a>
+                        </li>
+                    </ul>
+                </div>
+                <button class="btn border-3 border-dark d-none d-md-flex text-white" style="background-color: #505050; border-radius: 12px;">
                     For Admin
                 </button>
             </div>
