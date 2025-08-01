@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HandyQServe - Contact Us</title>
+
+    <!-- Bootstrap-Style-link -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Aos-Style-link -->
+    <link rel="stylesheet" href="css/aos.css">
+    <!-- Coustome-Style-link -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact-us.css">
+    <!-- Responsive-Style-link -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="icons/favicon.svg" type="image/x-icon">
+</head>
+    <body>
+
+        <!-- Page-wrapper-Start -->
+        <div class="page_wrapper">
+
+        <!-- Preloader -->
+        <div id="preloader">
+        <div id="loader"></div>
+        </div>
+
+        <div class="container-fluid p-4">
+            <div class="d-md-flex justify-content-center align-items-center px-md-3 gap-2">
+                <nav class="navbar navbar-expand-lg navbar-dark">
+                    <div class="w-100 header-navbar">
+                        <div class="col-lg-12">
+                            <ul class="nav-links d-flex align-items-center justify-content-between gap-3">
+                                <div class="logo">
+                                    <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo"></a>
+                                </div>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="#faq">FAQ</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#download">Download</a></li>
+                                <li class="btn btn-primary request-demo">
+                                    <a href="#" class="text-white">Sign Up</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button
+                        class="navbar-toggler btn btn-secondary border-3 border-dark"
+                        data-toggle="collapse"
+                        data-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="true"
+                        aria-label="Toggle navigation"
+                        style="background-color: #505050; border-radius: 12px;"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </nav>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav d-flex align-items-center">
+                        <li class="nav-item">
+                            <a href="./about.html" class="nav-link">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#faq" class="nav-link">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#download" class="nav-link">Download</a>
+                        </li>
+                    </ul>
+                </div>
+                <button class="btn border-3 border-dark d-none d-md-flex text-white" style="background-color: #505050; border-radius: 12px;">
+                    For Admin
+                </button>
+            </div>
+        </div>
+
+        <main>
+
+            <section class="contact-section">
+                <div class="container">
+                    <div class="row position-relative">
+                        <div class="col-lg-8">
+                            <div class="section-header">Get Started</div>
+                            <h1 class="main-heading">Get in touch with us. We're here to assist you.</h1>
+                            
+                            <form id="contactForm">
+                                <div id="formAlert"></div>
+                                <div class="row">
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-group">
+                                            <label for="name">Your Name</label>
+                                            <input type="text" class="form-control" id="name" name="name" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-group">
+                                            <label for="email">Email Address</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-4">
+                                        <div class="form-group">
+                                            <label for="phone">Phone Number (optional)</label>
+                                            <input type="tel" class="form-control" id="phone" name="phone">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group mb-4">
+                                    <label for="message">Message</label>
+                                    <textarea class="form-control message-field" id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary" id="submitBtn">
+                                    <span id="submitText">Leave us a Message</span>
+                                    <span id="submitSpinner" class="spinner-border spinner-border-sm ml-2" style="display: none;"></span>
+                                    <svg id="submitArrow" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="ml-2">
+                                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+                        
+                        <div class="social-icons d-lg-block">
+                            <a href="#" class="social-icon">
+                                <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M2.66844 11.1528L2.65371 6.64609H0.725586V4.71466H2.65371V3.42705C2.65371 1.68927 3.728 0.851807 5.27555 0.851807C6.01684 0.851807 6.65395 0.907091 6.83962 0.9318V2.74787L5.76631 2.74836C4.92466 2.74836 4.7617 3.14898 4.7617 3.73687V4.71466H7.15265L6.50995 6.64609H4.76169V11.1528H2.66844Z" fill="#1E2532"/>
+                                </svg>
+
+                            </a>
+                            <a href="#" class="social-icon">
+                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_2284_6396)">
+                                        <path d="M9.30367 1.56152H3.90493C2.41411 1.56152 1.20557 2.76312 1.20557 4.24537V9.61305C1.20557 11.0953 2.41411 12.2969 3.90493 12.2969H9.30367C10.7945 12.2969 12.003 11.0953 12.003 9.61305V4.24537C12.003 2.76312 10.7945 1.56152 9.30367 1.56152Z" stroke="#1E2532" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8.76365 6.59166C8.83028 7.03838 8.75353 7.49462 8.54433 7.89548C8.33513 8.29634 8.00413 8.6214 7.5984 8.82444C7.19268 9.02748 6.73289 9.09815 6.28444 9.0264C5.83598 8.95466 5.4217 8.74415 5.10052 8.42481C4.77934 8.10547 4.56761 7.69358 4.49545 7.2477C4.42328 6.80183 4.49437 6.34469 4.69858 5.9413C4.90279 5.5379 5.22974 5.2088 5.63292 5.00081C6.03609 4.79281 6.49497 4.7165 6.94428 4.78275C7.40259 4.85032 7.82689 5.06265 8.15451 5.38839C8.48213 5.71412 8.69569 6.13598 8.76365 6.59166Z" stroke="#1E2532" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <ellipse cx="9.5727" cy="3.97556" rx="0.810001" ry="0.805153" fill="white"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_2284_6396">
+                                            <rect width="12.957" height="12.8824" fill="white" transform="translate(0.12561 0.487305)"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+
+                            </a>
+                            <a href="#" class="social-icon">
+                                <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10.8489 1.66371C10.4632 1.85686 10.0776 1.92124 9.62772 1.98562C10.0776 1.72809 10.399 1.34181 10.5275 0.82676C10.1419 1.08428 9.69199 1.21305 9.17782 1.34181C8.7922 0.955522 8.21376 0.697998 7.63532 0.697998C6.54272 0.697998 5.57866 1.66371 5.57866 2.82257C5.57866 3.01571 5.57866 3.14447 5.64293 3.27324C3.90763 3.20886 2.30086 2.3719 1.27253 1.08428C1.07972 1.40619 1.01545 1.72809 1.01545 2.17876C1.01545 2.88695 1.40107 3.53076 1.97951 3.91705C1.65815 3.91705 1.3368 3.78828 1.01545 3.65952C1.01545 4.68962 1.72242 5.52657 2.68648 5.71971C2.49367 5.78409 2.30086 5.78409 2.10805 5.78409C1.97951 5.78409 1.85096 5.78409 1.72242 5.71971C1.97951 6.55667 2.75075 7.20048 3.71481 7.20048C3.00784 7.7799 2.10805 8.10181 1.07972 8.10181C0.886905 8.10181 0.758364 8.10181 0.565552 8.10181C1.52961 8.68124 2.62221 9.06752 3.77908 9.06752C7.63532 9.06752 9.75626 5.84848 9.75626 3.08009C9.75626 3.01571 9.75626 2.88695 9.75626 2.82257C10.2062 2.50067 10.5918 2.11438 10.8489 1.66371Z" fill="#1E2532"/>
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="container d-flex flex-column my-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card email-support">
+                            <div class="card-content">
+                                <h2>Email Support</h2>
+                                <p>Email us directly for any inquiry or <br /> assistance.</p>
+                                <button class="btn btn-primary">Email Us</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card live-chat">
+                            <div class="card-content">
+                                <h2>Live Chat</h2>
+                                <p>Get real-time assistance through our <br /> live chat support channel.</p>
+                                <button class="btn btn-primary">Chat With Us</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="row faq-section" id="faq">
+                <div class="container align-items-center">
+                    <div class="d-flex justify-content-center">
+                        <button class="rounded-pill shadow-sm border-0 bg-white">
+                            <img src="./icons/faq.svg" alt="faq">
+                            <span>FAQ</span>
+                        </button>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-center flex-column mt-5 mb-5 header">
+                        <h1>Frequently Asked Questions (FAQs)</h1>
+                        <p>See how real businesses use HandyQServe to achieve remarkable results with staff management.</p>
+                    </div>
+
+                    <div class="faq bg-white">
+                        <div class="accordion" id="accordion">
+                            <div class="card">
+                                <div class="card-header" id="headingOne">
+                                    <button class="btn w-100 text-left accordion-button" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        <span class="title">What is HandyQServe?</span>
+                                        <svg class="icon" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="collapseOne" class="" aria-labelledby="headingOne" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>
+                                            HandyQServe is a smart, technology-driven task and workforce optimization platform designed to streamline operations for both service-based and project-driven organizations.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header" id="headingThwo">
+                                    <button class="btn w-100 text-left accordion-button" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <span class="title">How does HandyQServe Work?</span>
+                                        <svg class="icon" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-90"></rect>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="collapseTwo" class="" aria-labelledby="headingThwo" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>
+                                        HandyQServe helps reduce manual overhead, eliminate redundancies, and enhance real-time visibility into team performance.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header" id="headingThree">
+                                    <button class="btn w-100 text-left accordion-button" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        <span class="title">How does digital management work?</span>
+                                        <svg class="icon" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-90"></rect>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="collapseThree" class="" aria-labelledby="headingThree" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>
+                                            Digital management uses smart technology to automate and streamline business operations like task scheduling, workforce coordination, and performance tracking. With HandyQServe, this means replacing manual processes with digital tools that provide real-time updates, improve efficiency, and allow better decision-making through data insights.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header" id="headingFour">
+                                    <button class="btn w-100 text-left accordion-button" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                        <span class="title">How do I access HandyQServe services?</span>
+                                        <svg class="icon" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-90"></rect>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="collapseFour" class="" aria-labelledby="headingFour" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>
+                                            You can access HandyQServe through its web-based platform or compatible mobile devices. Once onboarded, businesses can customize the platform to fit their workflow needs, manage tasks, assign team roles, and monitor operations—all from a single, easy-to-use interface.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <div class="card-header" id="headingFive">
+                                    <button class="btn w-100 text-left accordion-button" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                        <span class="title">Can I trust the accuracy of the results obtained through HandyQServe?</span>
+                                        <svg class="icon" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-0"></rect>
+                                            <rect y="7" width="16" height="2" rx="1" class="icon-rect rotate-90"></rect>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="collapseFive" class="" aria-labelledby="headingFive" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>
+                                            Yes. HandyQServe is built with automation and real-time analytics to reduce human error, eliminate redundancies, and provide consistent, reliable performance insights. Its data-driven approach ensures that task tracking, workforce metrics, and operational results are accurate and trustworthy for better business decisions.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- go top button -->
+        <div class="scroll_to_top">
+            <span><img src="icons/scroll-to-top.svg" alt="image" ></span>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="row text-white p-4 banner">
+                    <div class="col-lg-12 d-md-flex justify-content-between">
+                        <div>
+                            <p>Newsletter</p>
+                            <p>Be the first one to know  about discounts, offers and events</p>
+                        </div>
+                        <input type="text" class="" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div class="row links mt-5">
+                    <div class="col-md-3">
+                        <div class="d-flex flex-column align-items-start">
+                            <h4>Company</h6>
+                            <p><a href="./about.html">About Us</a></p>
+                            <p>Careers</p>
+                            <p>Blog</p>
+                            <p>Press</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="d-flex flex-column align-items-start">
+                            <h4>Community</h4>
+                            <p>Refer a Brand</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="d-flex flex-column align-items-start">
+                            <h4>Support</h4>
+                            <p><a href="./contact-us.html">Help Center</a></p>
+                            <p><a href="./contact-us.html">Contact Us</a></p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="d-flex flex-column align-items-start">
+                            <h4>Legal</h4>
+                            <p><a href="./privacy-policy.html">Privacy</a></p>
+                            <p><a href="./terms-and-conditions.html">Terms of Service</a></p>
+                            <p>Cookies</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr />
+
+                <div class="row mt-4">
+                    <div class="col-lg-12 text-center">
+                        <p>&copy; 2025 HandyQServe. All rights reserved.</p>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+        <!-- Jquery-js-Link -->
+        <script src="js/jquery.js"></script>
+        <!-- bootstrap-js-Link -->
+        <script src="js/bootstrap.min.js"></script>
+        <!-- aos-js-Link -->
+        <script src="js/aos.js"></script>    
+        <!-- main-js-Link -->
+        <script src="js/main.js"></script>
+
+        <!-- Firebase SDK -->
+        <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.23.0/firebase-app-compat.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.23.0/firebase-firestore-compat.min.js"></script> -->
+
+        <script>
+            // Firebase configuration - Replace with your config
+            const firebaseConfig = {
+                apiKey: "your-api-key",
+                authDomain: "your-project.firebaseapp.com",
+                projectId: "your-project-id",
+                storageBucket: "your-project.appspot.com",
+                messagingSenderId: "123456789",
+                appId: "your-app-id"
+            };
+
+            // Initialize Firebase
+            firebase.initializeApp(firebaseConfig);
+            const db = firebase.firestore();
+
+            // Form submission handler
+            document.getElementById('contactForm').addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                const submitBtn = document.getElementById('submitBtn');
+                const submitText = document.getElementById('submitText');
+                const submitSpinner = document.getElementById('submitSpinner');
+                const submitArrow = document.getElementById('submitArrow');
+                const formAlert = document.getElementById('formAlert');
+
+                // Reset button state
+                function resetButtonState() {
+                    submitBtn.disabled = false;
+                    submitText.textContent = 'Leave us a Message';
+                    submitSpinner.style.display = 'none';
+                    submitArrow.style.display = 'inline-block';
+                }
+                
+                // Get form data
+                const formData = {
+                    name: document.getElementById('name').value.trim(),
+                    email: document.getElementById('email').value.trim(),
+                    phone: document.getElementById('phone').value.trim(),
+                    message: document.getElementById('message').value.trim(),
+                    timestamp: firebase.firestore.FieldValue.serverTimestamp(),
+                    status: 'new'
+                };
+                
+                // Basic validation
+                if (!formData.name || !formData.email || !formData.message) {
+                    showAlert('Please fill in all required fields.', 'danger');
+                    return;
+                }
+                
+                // Email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(formData.email)) {
+                    showAlert('Please enter a valid email address.', 'danger');
+                    return;
+                }
+                
+                // Show loading state
+                submitBtn.disabled = true;
+                submitText.textContent = 'Sending...';
+                submitSpinner.style.display = 'inline-block';
+                submitArrow.style.display = 'none';
+                formAlert.innerHTML = '';
+                
+                try {
+                    // Add document to Firestore
+                    await db.collection('contact-submissions').add(formData);
+                    
+                    // Success feedback
+                    showAlert('Thank you! Your message has been sent successfully. We\'ll get back to you soon.', 'success');
+                    
+                    // Reset form
+                    document.getElementById('contactForm').reset();
+                    
+                } catch (error) {
+                    console.error('Error submitting form:', error);
+                    showAlert('Sorry, there was an error sending your message. Please try again.', 'danger');
+                } finally {
+                    // Reset button state
+                    resetButtonState();
+                }
+            });
+            
+            function showAlert(message, type) {
+                const formAlert = document.getElementById('formAlert');
+                formAlert.innerHTML = `
+                    <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+                        ${message}
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                `;
+            }
+        </script>
+        
+    </body>
+</html>
