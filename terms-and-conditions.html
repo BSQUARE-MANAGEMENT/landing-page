@@ -15,6 +15,8 @@
 
         <!-- Responsive-Style-link -->
         <link rel="stylesheet" href="css/responsive.css">
+        <!-- Cookie Policy -->
+        <link rel="stylesheet" href="css/cookie.css">
         <!-- Favicon -->
         <link rel="shortcut icon" href="icons/favicon.svg" type="image/x-icon">
     </head>
@@ -85,13 +87,13 @@
 
         <main>
             <div class="container">
-                <div class="wrapper">
+                <div class="wrapper" aria-label="Terms and Conditions Content">
                     <header class="d-md-flex justify-content-between align-items-center border-bottom mb-4">
                         <div>
                             <h1>Terms And Conditions</h1>
                             <p>Last updated: May 25, 2025</p>
                         </div>
-                        <img src="./images/legal.png" alt="">
+                        <img src="./images/legal.png" alt="Legal Document" aria-label="Legal Document">
                     </header>
 
                     <div class="d-flex flex-column gap-4">
@@ -115,7 +117,7 @@
                             <h2>Definitions</h2>
                         </header>
                         <div class="card content">
-                            <ul>
+                            <ul aria-label="Definitions List">
                                 <li>"The Company" refers to HandyQServe, its staff, and affiliates.</li>
                                 <li>"Client" refers to any individual or companies who uses the Company's digital management services.</li>
                             </ul>
@@ -130,7 +132,7 @@
                             <p>
                                 The Company offers remote management platforms.<br>Our services include but are not limited to:
                             </p>
-                            <ul>
+                            <ul aria-label="Services Provided List">
                                 <li>Smart Scheduling – Assign and manage cleaning jobs with ease.</li>
                                 <li>Real-Time Staff Tracking – Monitor check-ins, check-outs, and job progress.</li>
                                 <li>Automated Timesheets & Payroll – Reduce paperwork and ensure accurate payments.</li>
@@ -148,7 +150,7 @@
                             <p>
                                 Users must be:
                             </p>
-                            <ul>
+                            <ul aria-label="Eligibility List">
                                 <li>Registered and verified staff of affiliated cleaning companies</li>
                             </ul>
                         </div>
@@ -162,7 +164,7 @@
                             <p>
                                 By using the Site, you represent and warrant that:
                             </p>
-                            <ul>
+                            <ul aria-label="User Representations List">
                                 <li>all information you shall provide at the time of registration will be true,
                                 accurate, current, and complete;</li>
                                 <li>you will maintain the accuracy of such information and promptly update such registration information as necessary;</li>
@@ -255,7 +257,7 @@
                             <p>
                                 For any questions or concerns regarding these terms, please contact us at:
                             </p>
-                            <ul>
+                            <ul aria-label="Contact Information List">
                                 <li>Company Name: HandyQ Serve Ltd.</li>
                                 <li>Address: xxxxxxxxxxxx xxxxxx xxxxxxxx xxxxxxx xxxxxxxx.</li>
                                 <li>Phone Number: 0912 345 6789</li>
@@ -273,7 +275,7 @@
 
         <!-- go top button -->
         <div class="scroll_to_top">
-            <span><img src="icons/scroll-to-top.svg" alt="image" ></span>
+            <span><img src="icons/scroll-to-top.svg" alt="Scroll to top" aria-label="Scroll to top"></span>
         </div>
         
         <footer>
@@ -284,7 +286,8 @@
                             <p>Newsletter</p>
                             <p>Be the first one to know  about discounts, offers and events</p>
                         </div>
-                        <input type="text" class="" placeholder="Enter your email">
+                        <label for="newsletter-email" class="sr-only">Email address</label>
+                        <input type="email" id="newsletter-email" class="" placeholder="Enter your email" aria-label="Enter your email for newsletter">
                     </div>
                 </div>
 
@@ -316,7 +319,7 @@
                             <h4>Legal</h4>
                             <p><a href="./privacy-policy.html">Privacy</a></p>
                             <p><a href="./terms-and-conditions.html">Terms of Service</a></p>
-                            <p>Cookies</p>
+                            <p role="button" onclick="showCookieWidget()">Cookies</p>
                         </div>
                     </div>
                 </div>
@@ -332,6 +335,63 @@
             </div>
         </footer>
 
+        <div id="cookieOverlay" class="cookie-overlay">
+            <div class="cookie-widget">
+                <div class="cookie-title">
+                    <span class="cookie-emoji" aria-hidden="true">🍪</span>
+                    This website uses cookies
+                </div>
+                
+                <div class="cookie-description">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our 
+                    <a href="#" class="cookie-link" aria-label="Read our Cookie Policy">Cookie Policy.</a>
+                </div>
+                
+                <div class="cookie-settings-title">Change cookie settings</div>
+                
+                <div class="cookie-option">
+                    <div class="cookie-option-label">
+                        <div class="custom-checkbox checked disabled">
+                            <input type="checkbox" checked disabled aria-checked="true" aria-disabled="true">
+                        </div>
+                        Analytical
+                    </div>
+                    <div class="cookie-option-description">
+                        Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                    </div>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="custom-checkbox" data-type="external-media">
+                        <input type="checkbox" id="externalMedia" aria-checked="false" aria-label="Allow external media cookies">
+                    </div>
+                    <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                        External media
+                    </div>
+                    <div class="cookie-option-description">
+                        Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                    </div>
+                </div>
+                
+                <div class="cookie-option">
+                    <div class="custom-checkbox checked" data-type="marketing">
+                        <input type="checkbox" id="marketing" checked aria-checked="true" aria-label="Allow marketing cookies">
+                    </div>
+                    <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                        Marketing
+                    </div>
+                    <div class="cookie-option-description">
+                        Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                    </div>
+                </div>
+                
+                <div class="cookie-buttons">
+                    <button class="btn btn-decline" onclick="declineCookies()" aria-label="Decline cookies">Decline cookies</button>
+                    <button class="btn btn-accept" onclick="acceptCookies()" aria-label="Accept all cookies">Accept all cookies</button>
+                </div>
+            </div>
+        </div>
+
         <!-- Jquery-js-Link -->
         <script src="js/jquery.js"></script>
         <!-- bootstrap-js-Link -->
@@ -340,6 +400,8 @@
         <script src="js/aos.js"></script>
         <!-- main-js-Link -->
         <script src="js/main.js"></script>
+        <!-- cookie-js-Link -->
+        <script src="js/cookie.js"></script>
         
     </body>
 </html>

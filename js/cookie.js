@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
 function initializeCookieWidget() {
     // Check if user has already made a choice
     const consentGiven = getCookie(COOKIE_CONSENT_KEY);
+    console.log('Cookie consent status:', consentGiven);
     
     if (!consentGiven) {
         // Show widget if no consent given

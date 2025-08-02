@@ -15,10 +15,19 @@
     <link rel="stylesheet" href="css/about.css">
     <!-- Responsive-Style-link -->
     <link rel="stylesheet" href="css/responsive.css">
+    <!-- Cookie Policy -->
+    <link rel="stylesheet" href="css/cookie.css">
     <!-- Favicon -->
     <link rel="shortcut icon" href="icons/favicon.svg" type="image/x-icon">
 </head>
 <body>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('en')" id="btn-en" class="active">EN</button>
+        <span class="separator">|</span>
+        <button onclick="switchLanguage('fr')" id="btn-fr">FR</button>
+    </div>
 
     <!-- Page-wrapper-Start -->
     <div class="page_wrapper">
@@ -35,7 +44,7 @@
                     <div class="col-lg-12">
                         <ul class="nav-links d-flex align-items-center justify-content-between gap-3">
                             <div class="logo">
-                                <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo"></a>
+                                <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo" aria-label="HandyQServe Home"></a>
                             </div>
                             <li><a href="./about.html">About Us</a></li>
                             <li><a href="./index.html#faq">FAQ</a></li>
@@ -96,7 +105,7 @@
             <div class="container">
                 <div class="col-md-12 d-md-flex gap-4 py-4 my-4">
                     <div class="col-md-6">
-                        <img src="images/send-money.png" alt="icon-denoting-exchange-currency">
+                        <img src="images/send-money.png" alt="Send Money Icon" aria-label="Send Money Icon">
                     </div>
                     <div class="col-md-6 text-content d-flex flex-column align-items-md-start justify-content-md-center gap-2">
                         <h1 class="">Company Overview</h1>
@@ -124,13 +133,13 @@
                         <p class="text-white">To simplify and strengthen service operations through intelligent task management—enabling organizations and their teams to work smarter, deliver faster, and perform better.</p>
                     </div>
                     <div class="col-md-4">
-                        <img src="images/mission-statement.png" alt="mission" class="mission">
+                        <img src="images/mission-statement.png" alt="Mission Statement" class="mission" aria-label="Mission Statement">
                     </div>
                 </div>
 
                 <div class="col-md-12 d-md-flex gap-4 py-4">
                     <div class="col-md-4">
-                        <img src="images/vision-statement.png" alt="vision" class="vision">
+                        <img src="images/vision-statement.png" alt="Vision Statement" class="vision" aria-label="Vision Statement">
                     </div>
                     <div class="col-md-8 text-content d-flex flex-column align-items-md-start justify-content-md-center gap-2">
                         <h1 class="text-white">Vision Statement</h1>
@@ -185,7 +194,7 @@
                 </div>
 
                 <div>
-                    <img src="./images/office-image.png" alt="">
+                    <img src="./images/office-image.png" alt="Office Image" aria-label="Office Image">
                 </div>
             </div>
          </div>
@@ -200,8 +209,8 @@
                         <p>Download our mobile app to stay connected and access all features on the go. Get started today!</p>
 
                         <div class="d-flex gap-2">
-                            <img src="./images/play-store.png" alt="play-store">
-                            <img src="./images/app-store.png" alt="app-store">
+                            <img src="./images/play-store.png" alt="Download on Google Play" aria-label="Download on Google Play">
+                            <img src="./images/app-store.png" alt="Download on App Store" aria-label="Download on App Store">
                         </div>
                     </div>
                 </div>
@@ -212,7 +221,7 @@
 
     <!-- go top button -->
     <div class="scroll_to_top">
-        <span><img src="icons/scroll-to-top.svg" alt="image" ></span>
+        <span><img src="icons/scroll-to-top.svg" alt="Scroll to top" aria-label="Scroll to top"></span>
     </div>
     
     <footer>
@@ -223,7 +232,8 @@
                         <p>Newsletter</p>
                         <p>Be the first one to know  about discounts, offers and events</p>
                     </div>
-                    <input type="text" class="" placeholder="Enter your email">
+                    <label for="newsletter-email" class="sr-only">Email address</label>
+                    <input type="email" id="newsletter-email" class="" placeholder="Enter your email" aria-label="Enter your email for newsletter">
                 </div>
             </div>
 
@@ -255,7 +265,7 @@
                         <h4>Legal</h4>
                         <p><a href="./privacy-policy.html">Privacy</a></p>
                         <p><a href="./terms-and-conditions.html">Terms of Service</a></p>
-                        <p>Cookies</p>
+                        <p role="button" onclick="showCookieWidget()">Cookies</p>
                     </div>
                 </div>
             </div>
@@ -271,6 +281,63 @@
         </div>
     </footer>
 
+    <div id="cookieOverlay" class="cookie-overlay">
+        <div class="cookie-widget">
+            <div class="cookie-title">
+                <span class="cookie-emoji" aria-hidden="true">🍪</span>
+                This website uses cookies
+            </div>
+            
+            <div class="cookie-description">
+                Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our 
+                <a href="#" class="cookie-link" aria-label="Read our Cookie Policy">Cookie Policy.</a>
+            </div>
+            
+            <div class="cookie-settings-title">Change cookie settings</div>
+            
+            <div class="cookie-option">
+                <div class="cookie-option-label">
+                    <div class="custom-checkbox checked disabled">
+                        <input type="checkbox" checked disabled aria-checked="true" aria-disabled="true">
+                    </div>
+                    Analytical
+                </div>
+                <div class="cookie-option-description">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-option">
+                <div class="custom-checkbox" data-type="external-media">
+                    <input type="checkbox" id="externalMedia" aria-checked="false" aria-label="Allow external media cookies">
+                </div>
+                <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                    External media
+                </div>
+                <div class="cookie-option-description">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-option">
+                <div class="custom-checkbox checked" data-type="marketing">
+                    <input type="checkbox" id="marketing" checked aria-checked="true" aria-label="Allow marketing cookies">
+                </div>
+                <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                    Marketing
+                </div>
+                <div class="cookie-option-description">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-buttons">
+                <button class="btn btn-decline" onclick="declineCookies()" aria-label="Decline cookies">Decline cookies</button>
+                <button class="btn btn-accept" onclick="acceptCookies()" aria-label="Accept all cookies">Accept all cookies</button>
+            </div>
+        </div>
+    </div>
+
     <!-- Jquery-js-Link -->
     <script src="js/jquery.js"></script>
     <!-- bootstrap-js-Link -->
@@ -279,6 +346,8 @@
     <script src="js/aos.js"></script>
     <!-- main-js-Link -->
     <script src="js/main.js"></script>
+    <!-- cookie-js-Link -->
+    <script src="js/cookie.js"></script>
     
 </body>
 </html>
