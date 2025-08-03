@@ -380,7 +380,7 @@ button:focus,
 
 .about-hero-wrapper {
     height: 685px;
-    background: url('../images/about-hero-image.png');
+    background: url('../images/about-hero-image.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -813,6 +813,11 @@ footer {
 footer .banner {
     background-color: var(--blue);
     border-radius: 12px;
+}
+
+footer .banner p:first-of-type {
+    font-size: 18px;
+    font-weight: 500;
 }
 
 footer input {

@@ -197,6 +197,10 @@
         width: 100%;
     }
 
+    footer .banner {
+        border-radius: 0px;
+    }
+
     
 }
 

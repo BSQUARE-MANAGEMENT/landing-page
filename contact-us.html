@@ -42,7 +42,7 @@
                                 <li><a href="./about.html">About Us</a></li>
                                 <li><a href="#faq">FAQ</a></li>
                                 <li><a href="#services">Services</a></li>
-                                <li><a href="#download">Download</a></li>
+                                <li><a href="./download.html">Download</a></li>
                                 <li class="btn btn-primary request-demo">
                                     <a href="#" class="text-white">Sign Up</a>
                                 </li>
@@ -75,7 +75,7 @@
                             <a href="#services" class="nav-link">Services</a>
                         </li>
                         <li class="nav-item">
-                            <a href="#download" class="nav-link">Download</a>
+                            <a href="./download.html" class="nav-link">Download</a>
                         </li>
                     </ul>
                 </div>
@@ -123,9 +123,7 @@
                                 
                                 <div class="form-group mb-4">
                                     <label for="message">Message <span aria-label="required">*</span></label>
-                                    <textarea class="form-control message-field" id="message" name="message" rows="5" required 
-                                            aria-describedby="message-error message-help">
-                                    </textarea>
+                                    <textarea class="form-control message-field" id="message" name="message" rows="5" required aria-describedby="message-error message-help"></textarea>
                                     <div id="message-help" class="sr-only">Please provide details about your inquiry</div>
                                     <div id="message-error" class="invalid-feedback" role="alert"></div>
                                 </div>
@@ -379,7 +377,7 @@
             </div>
         </footer>
 
-        <div id="cookieOverlay" class="cookie-overlay">
+        <div id="cookieOverlay" class="cookie-overlay hidden">
             <div class="cookie-widget">
                 <div class="cookie-title">
                     <span class="cookie-emoji" aria-hidden="true">🍪</span>
@@ -447,24 +445,26 @@
         <!-- cookie-js-Link -->
         <script src="js/cookie.js"></script>
 
-        <!-- Firebase SDK -->
-        <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.23.0/firebase-app-compat.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.23.0/firebase-firestore-compat.min.js"></script> -->
+        <script type="module">
+            // Import Firebase modules
+            import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+            import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
 
-        <script>
-            // Firebase configuration - Replace with your config
+            // Firebase configuration - Replace with your actual config
             const firebaseConfig = {
-                apiKey: "your-api-key",
-                authDomain: "your-project.firebaseapp.com",
-                projectId: "your-project-id",
-                storageBucket: "your-project.appspot.com",
-                messagingSenderId: "123456789",
-                appId: "your-app-id"
+                apiKey: "AIzaSyDBFu9V9y8pkoA-gKtXPPmQFpJUTEmAfnw",
+                authDomain: "handyqserve-website.firebaseapp.com",
+                projectId: "handyqserve-website",
+                storageBucket: "handyqserve-website.firebasestorage.app",
+                messagingSenderId: "891428720199",
+                appId: "1:891428720199:web:c6c737a33e176d859b6b62"
             };
 
             // Initialize Firebase
-            firebase.initializeApp(firebaseConfig);
-            const db = firebase.firestore();
+            const app = initializeApp(firebaseConfig);
+            
+            // Initialize Firestore
+            const db = getFirestore(app);
 
             // Form submission handler
             document.getElementById('contactForm').addEventListener('submit', async function(e) {
@@ -476,7 +476,7 @@
                 const submitArrow = document.getElementById('submitArrow');
                 const formAlert = document.getElementById('formAlert');
 
-                // Reset button state
+                // Reset button state function
                 function resetButtonState() {
                     submitBtn.disabled = false;
                     submitText.textContent = 'Leave us a Message';
@@ -490,7 +490,7 @@
                     email: document.getElementById('email').value.trim(),
                     phone: document.getElementById('phone').value.trim(),
                     message: document.getElementById('message').value.trim(),
-                    timestamp: firebase.firestore.FieldValue.serverTimestamp(),
+                    timestamp: serverTimestamp(),
                     status: 'new'
                 };
                 
@@ -515,8 +515,9 @@
                 formAlert.innerHTML = '';
                 
                 try {
-                    // Add document to Firestore
-                    await db.collection('contact-submissions').add(formData);
+                    // Add document to Firestore using v9 syntax
+                    const docRef = await addDoc(collection(db, 'contact-us-form'), formData);
+                    console.log('Document written with ID: ', docRef.id);
                     
                     // Success feedback
                     showAlert('Thank you! Your message has been sent successfully. We\'ll get back to you soon.', 'success');
@@ -525,7 +526,7 @@
                     document.getElementById('contactForm').reset();
                     
                 } catch (error) {
-                    console.error('Error submitting form:', error);
+                    console.error('Error adding document: ', error);
                     showAlert('Sorry, there was an error sending your message. Please try again.', 'danger');
                 } finally {
                     // Reset button state
