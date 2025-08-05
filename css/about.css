@@ -50,7 +50,7 @@ main .core-values-section .card {
 main .core-values-section .customer-centricity {
     background-color: var(--light-blue);
     background-size: auto;
-    background-image: url('../images/customer-centricity.png');
+    background-image: url('../images/customer-centricity.webp');
     background-repeat: no-repeat;
     background-position: top 20px right 0px;
     border-radius: 16px;
@@ -71,7 +71,7 @@ main .core-values-section .efficiency {
     justify-content: flex-end;
     background-color: #F7F0F8;
     background-size: auto;
-    background-image: url('../images/efficiency.png');
+    background-image: url('../images/efficiency.webp');
     background-repeat: no-repeat;
     background-position: top -20px right 0px;
     border-radius: 16px;

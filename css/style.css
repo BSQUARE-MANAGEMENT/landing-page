@@ -371,7 +371,7 @@ button:focus,
 
 .hero-wrapper {
     height: 685px;
-    background: url('../images/hero-bg.png');
+    background: url('../images/hero-bg.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -528,7 +528,7 @@ main .about-section .card-1 h2 {
 main .about-section .card-2 {
     background-size: cover;
     background-position: center;
-    background-image: url('../images/male-with-female.png');
+    background-image: url('../images/male-with-female.webp');
     background-repeat: no-repeat;
 }
 main .about-section .card-2 .card-content {
@@ -557,7 +557,7 @@ main .about-section .card-4 .card-content p {
 
 main .about-section .card-3 {
     background-size: auto;
-    background-image: url('../images/golder-star.png');
+    background-image: url('../images/golder-star.webp');
     background-repeat: no-repeat;
     background-position: top 60px right 0px;
     padding: 3rem 0;
@@ -657,7 +657,7 @@ main .offerings-section .accessibility {
 main .offerings-section .innovation {
     background-color: var(--light-blue);
     background-size: auto;
-    background-image: url('../images/innovation.png');
+    background-image: url('../images/innovation.webp');
     background-repeat: no-repeat;
     background-position: top 20px right 0px;
     border-radius: 16px;
@@ -760,7 +760,7 @@ main .faq .accordion-closed {
 main .download-section .card {
     background-color: #F9FAFB;
     background-size: auto;
-    background-image: url('../images/mobile-dashboard.png');
+    background-image: url('../images/mobile-dashboard.webp');
     background-repeat: no-repeat;
     background-position: top 20px right 0px;
     border-radius: 16px;
