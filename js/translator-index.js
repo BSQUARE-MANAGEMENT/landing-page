@@ -6,6 +6,7 @@ const translations = {
         nav_faq: "FAQ",
         nav_services: "Services",
         nav_download: "Download",
+        nav_switch_lang: "Language",
         nav_signup: "Sign Up",
         nav_admin: "For Admin",
         
@@ -101,6 +102,7 @@ const translations = {
         nav_faq: "FAQ",
         nav_services: "Services",
         nav_download: "Télécharger",
+        nav_switch_lang: "Langue",
         nav_signup: "S'inscrire",
         nav_admin: "Pour l'administrateur",
         
@@ -202,10 +204,15 @@ function switchLanguage(lang) {
     
     // Update HTML lang attribute
     document.documentElement.lang = lang;
-    
-    // Update button states
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+
+    // update button text
+    document.querySelector('.lang-btn').textContent = lang === 'en' ? 'FR' : 'EN';
+
+    // Update language flag
+    const enFlag = `<img src="./images/GBP-flag.svg" alt="English" class="lang-flag">`;
+    const frFlag = `<img src="./images/EUR-flag.svg" alt="French" class="lang-flag">`;
+
+    document.getElementById('lang-flag').innerHTML = lang === 'en' ? frFlag : enFlag;
     
     // Update all translatable elements
     updatePageContent();

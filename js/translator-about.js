@@ -1,3 +1,4 @@
+// Translation data
 const translations = {
     en: {
         // Navigation
@@ -5,6 +6,7 @@ const translations = {
         nav_faq: "FAQ",
         nav_services: "Services",
         nav_download: "Download",
+        nav_switch_lang: "Language",
         nav_signup: "Sign Up",
         nav_admin: "For Admin",
         
@@ -82,6 +84,7 @@ const translations = {
         nav_faq: "FAQ",
         nav_services: "Services",
         nav_download: "Télécharger",
+        nav_switch_lang: "Langue",
         nav_signup: "S'inscrire",
         nav_admin: "Pour l'administrateur",
         
@@ -154,7 +157,7 @@ const translations = {
         cookie_accept: "Accepter tous les cookies"
     }
 };
-
+    
 // Current language state
 let currentLanguage = localStorage.getItem('preferredLanguage') || 'en';
 
@@ -162,15 +165,11 @@ let currentLanguage = localStorage.getItem('preferredLanguage') || 'en';
 function switchLanguage(lang) {
     currentLanguage = lang;
     localStorage.setItem('preferredLanguage', lang);
-    
-    // Update HTML lang attribute
     document.documentElement.lang = lang;
-    
-    // Update button states
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
-    
-    // Update all translatable elements
+    document.querySelector('.lang-btn').textContent = lang === 'en' ? 'FR' : 'EN';
+    const enFlag = `<img src="./images/GBP-flag.svg" alt="English" class="lang-flag">`;
+    const frFlag = `<img src="./images/EUR-flag.svg" alt="French" class="lang-flag">`;
+    document.getElementById('lang-flag').innerHTML = lang === 'en' ? frFlag : enFlag;
     updatePageContent();
 }
 
@@ -183,8 +182,6 @@ function updatePageContent() {
             element.textContent = translations[currentLanguage][key];
         }
     });
-
-    // Handle placeholder translations
     const placeholderElements = document.querySelectorAll('[data-translate-placeholder]');
     placeholderElements.forEach(element => {
         const key = element.getAttribute('data-translate-placeholder');
@@ -192,9 +189,7 @@ function updatePageContent() {
             element.placeholder = translations[currentLanguage][key];
         }
     });
-
-    // Update title
-    const titleKey = currentLanguage === 'fr' ? 'HandyQServe - À propos de nous' : 'HandyQServe - About Us';
+    const titleKey = currentLanguage === 'fr' ? 'HandyQServe - Bienvenue' : 'HandyQServe - Welcome';
     document.title = titleKey;
 }
 

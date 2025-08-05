@@ -19,6 +19,11 @@
     </head>
     <body style="background-color: #f5f5f4;">
 
+        <!-- Language Switcher -->
+        <div class="language-switcher">
+            <button onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')" class="lang-btn" id="btn-en" class="active">EN</button>
+        </div>
+
         <!-- Page-wrapper-Start -->
         <div class="page_wrapper">
 
@@ -63,16 +68,20 @@
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav d-flex align-items-center">
                         <li class="nav-item">
-                            <a href="./about.html" class="nav-link">About Us</a>
+                            <a href="./about.html" class="nav-link" data-translate="nav_about">About Us</a>
                         </li>
                         <li class="nav-item">
-                            <a href="./index.html#faq" class="nav-link">FAQ</a>
+                            <a href="./index.html#faq" class="nav-link" data-translate="nav_faq">FAQ</a>
                         </li>
                         <li class="nav-item">
-                            <a href="./index.html#service" class="nav-link">Services</a>
+                            <a href="./index.html#services" class="nav-link" data-translate="nav_services">Services</a>
                         </li>
                         <li class="nav-item">
-                            <a href="./download.html" class="nav-link">Download</a>
+                            <a href="./download.html" class="nav-link" data-translate="nav_download">Download</a>
+                        </li>
+                        <li class="nav-item flex justify-content-between pt-3 pb-3" onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')">
+                            <a href="#" class="text-white" data-translate="nav_switch_lang">Language</a>
+                            <span id="lang-flag" class="float-right"></span>
                         </li>
                     </ul>
                 </div>

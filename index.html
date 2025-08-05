@@ -98,9 +98,7 @@
 
     <!-- Language Switcher -->
     <div class="language-switcher">
-        <button onclick="switchLanguage('en')" id="btn-en" class="active">EN</button>
-        <span class="separator">|</span>
-        <button onclick="switchLanguage('fr')" id="btn-fr">FR</button>
+        <button onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')" class="lang-btn" id="btn-en" class="active">EN</button>
     </div>
 
     <!-- Page-wrapper-Start -->
@@ -157,6 +155,10 @@
                     </li>
                     <li class="nav-item">
                         <a href="./download.html" class="nav-link" data-translate="nav_download">Download</a>
+                    </li>
+                    <li class="nav-item flex justify-content-between pt-3 pb-3" onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')">
+                        <a href="#" class="text-white" data-translate="nav_switch_lang">Language</a>
+                        <span id="lang-flag" class="float-right"></span>
                     </li>
                 </ul>
             </div>

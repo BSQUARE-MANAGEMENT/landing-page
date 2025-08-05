@@ -34,6 +34,7 @@
 
 @media screen and (max-width:767px) {
     body {font-size: 14px; text-align: center;}
+    .navbar-expand-lg {gap: 0.5em;}
     .nav-links li {display: none;}
     .nav-links li.request-demo {display: flex;}
     .nav-links li.request-demo a {font-size: 14px;}
@@ -201,6 +202,9 @@
         border-radius: 0px;
     }
 
+    .language-switcher {
+        display: none;
+    }
     
 }
 
