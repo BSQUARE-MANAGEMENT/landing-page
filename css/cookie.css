@@ -175,12 +175,29 @@
         margin: 10px;
         padding: 25px;
     }
-    
-    .cookie-buttons {
-        flex-direction: column;
-    }
 }
 
 .hidden {
     display: none !important;
+}
+
+
+@media screen and (max-width:767px) {
+    .cookie-overlay {
+        padding: 13px;
+    }
+    .cookie-description, .cookie-option-description {
+        font-size: 12.5px;
+        line-height: 1.4;
+    }
+    .cookie-option-label {
+        font-size: 12px;
+    }
+    .cookie-buttons {
+        margin-top: 12px;
+    }
+    .btn-decline, .btn-accept {
+        padding: 8px;
+        font-size: 12px;
+    }
 }

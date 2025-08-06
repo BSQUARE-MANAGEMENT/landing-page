@@ -36,8 +36,8 @@
     body {font-size: 14px; text-align: center;}
     .navbar-expand-lg {gap: 0.5em;}
     .nav-links li {display: none;}
-    .nav-links li.request-demo {display: flex;}
-    .nav-links li.request-demo a {font-size: 14px;}
+    .nav-links li.request-demo {display: flex;padding: 8px 20px;}
+    .nav-links li.request-demo a {font-size: 12px;}
 
     .header-navbar {
         padding: 4px;
@@ -50,8 +50,8 @@
     }
 
     .hero-wrapper {
-        background-attachment: fixed;
         background-blend-mode: soft-light;
+        background-color: rgba(0, 0, 0, 0.45);
     }
 
     .hero-content {
@@ -66,7 +66,7 @@
     }
 
     .hero-content h2 {
-        font-size: 48px;
+        font-size: 40px;
         font-weight: 700;
         line-height: 1.2em;
         letter-spacing: -1.2px;
@@ -202,8 +202,17 @@
         border-radius: 0px;
     }
 
+    footer .links p, footer .links a {
+        font-size: 14px;
+    }
+
     .language-switcher {
         display: none;
+    }
+
+    /* ----------------------------------------------------------------------- */
+    .cookie-widget {
+        text-align: left;
     }
     
 }

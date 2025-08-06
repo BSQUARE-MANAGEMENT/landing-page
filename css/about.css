@@ -121,4 +121,22 @@ main .team-section {
     main .mission-section img {
         width: 80% !important;
     }
+
+    main .core-values-section h1 {
+        font-size: 32px;
+        letter-spacing: normal;
+    }
+
+    main .core-values-section p {
+        font-size: 16px;
+    }
+    
+    main .core-values-section .card {
+        background-blend-mode: soft-light;
+        padding: 1em;
+    }
+    
+    main .core-values-section .card-content {
+        max-width: 100%;
+    }
 }
