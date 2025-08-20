@@ -12,12 +12,12 @@ const translations = {
         
         // Hero Section
         hero_title: "Effortless Staff Management for Businesses",
-        hero_subtitle: "Simplify scheduling, tracking, and management for your business operations.",
+        hero_subtitle: "An AI-powered workforce optimization platform built for service delivery teams, project-driven departments, and government agencies.",
         hero_cta: "Sign up",
         
         // About Section
-        about_title: "Experience a new era in management solutions",
-        about_subtitle: "Simplify scheduling, tracking, and management for your business operations.",
+        about_title: "A Smarter Way to Manage Service Delivery",
+        about_subtitle: "HandyQServe is a technology-driven task and workforce management platform designed to automate routine workflows, optimize workforce coordination, and provide real-time operational visibility across your organization.We are purpose-built for teams that rely on field staff or internal service departments. We serve both frontline and back-office teams across industries such as:",
         
         // Cards
         card1_title: "Performance & Compliance Monitoring",
@@ -107,12 +107,12 @@ const translations = {
         
         // Hero Section
         hero_title: "Gestion du personnel sans effort pour les entreprises",
-        hero_subtitle: "Simplifiez la planification, le suivi et la gestion de vos opérations commerciales.",
+        hero_subtitle: "Une plateforme d'optimisation de la main-d'œuvre basée sur l'IA, conçue pour les équipes de prestation de services, les départements axés sur les projets et les agences gouvernementales.",
         hero_cta: "S'inscrire",
         
         // About Section
-        about_title: "Découvrez une nouvelle ère de solutions de gestion",
-        about_subtitle: "Simplifiez la planification, le suivi et la gestion de vos opérations commerciales.",
+        about_title: "Une façon plus intelligente de gérer la prestation de services",
+        about_subtitle: "HandyQServe est une plateforme technologique de gestion des tâches et des effectifs, conçue pour automatiser les flux de travail courants, optimiser la coordination des équipes et offrir une visibilité opérationnelle en temps réel au sein de votre organisation. Nous sommes spécialement conçus pour les équipes qui s'appuient sur du personnel de terrain ou des services internes. Nous accompagnons les équipes de terrain et de back-office dans des secteurs tels que :",
         
         // Cards
         card1_title: "Surveillance des performances et de la conformité",

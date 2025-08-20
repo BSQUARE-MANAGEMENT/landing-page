@@ -361,7 +361,7 @@ button:focus,
 
 .hero-wrapper {
     height: 100vh;
-    background: url('../images/hero-bg.png');
+    background: url('../images/hero-bg.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -370,7 +370,7 @@ button:focus,
 
 .about-hero-wrapper {
     height: 685px;
-    background: url('../images/about-hero-image.png');
+    background: url('../images/about-hero-image.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -518,7 +518,7 @@ main .about-section .card-1 h2 {
 main .about-section .card-2 {
     background-size: cover;
     background-position: center;
-    background-image: url('../images/user-satisfaction.png');
+    background-image: url('../images/user-satisfaction.webp');
     background-repeat: no-repeat;
 }
 main .about-section .card-2 .card-content {
