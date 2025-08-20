@@ -122,6 +122,11 @@ main .team-section {
         width: 80% !important;
     }
 
+    main .core-values-section {
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
     main .core-values-section h1 {
         font-size: 32px;
         letter-spacing: normal;

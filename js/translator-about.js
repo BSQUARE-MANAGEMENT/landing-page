@@ -4,7 +4,7 @@ const translations = {
         // Navigation
         nav_about: "About Us",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Product",
         nav_download: "Download",
         nav_switch_lang: "Language",
         nav_signup: "Sign Up",
@@ -17,7 +17,8 @@ const translations = {
         
         // Company Overview
         overview_title: "Company Overview",
-        overview_text: "HandyQServe is a smart, technology-driven task and workforce optimization platform designed to streamline operations for both service-based and project-driven organizations. Our solution enables businesses to automate task scheduling, optimize workforce management, and improve operational efficiency across a wide range of industries, including hospitality, healthcare, manufacturing, supply chain, cleaning, facilities management, logistics, and corporate services. Purpose-built for organizations that depend on frontline workers or cross-functional teams, HandyQServe helps reduce manual overhead, eliminate redundancies, and enhance real-time visibility into team performance. By automating routine workflows and enabling data-driven decision-making, the platform empowers both small businesses and large enterprises to focus on strategic goals, boost productivity, and achieve cost savings through scalable, flexible solutions.",
+        overview_text: "HandyQServe is a smart, technology-driven task and workforce optimization platform designed to streamline operations for both service-based and project-driven organizations. Our solution enables businesses to automate task scheduling, optimize workforce management, and improve operational efficiency across a wide range of industries, including hospitality, healthcare, manufacturing, supply chain, cleaning, facilities management, logistics, and corporate services.",
+        overview_text2: "Purpose-built for organizations that depend on frontline workers or cross-functional teams, HandyQServe helps reduce manual overhead, eliminate redundancies, and enhance real-time visibility into team performance. By automating routine workflows and enabling data-driven decision-making, the platform empowers both small businesses and large enterprises to focus on strategic goals, boost productivity, and achieve cost savings through scalable, flexible solutions.",
         
         // Mission & Vision
         mission_title: "Mission Statement",
@@ -82,7 +83,7 @@ const translations = {
         // Navigation
         nav_about: "À propos de nous",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Produit",
         nav_download: "Télécharger",
         nav_switch_lang: "Langue",
         nav_signup: "S'inscrire",
@@ -95,7 +96,8 @@ const translations = {
         
         // Company Overview
         overview_title: "Aperçu de l'entreprise",
-        overview_text: "HandyQServe est une plateforme intelligente et technologique d'optimisation des tâches et de la main-d'œuvre conçue pour rationaliser les opérations des organisations basées sur les services et axées sur les projets. Notre solution permet aux entreprises d'automatiser la planification des tâches, d'optimiser la gestion de la main-d'œuvre et d'améliorer l'efficacité opérationnelle dans un large éventail d'industries, notamment l'hôtellerie, la santé, la fabrication, la chaîne d'approvisionnement, le nettoyage, la gestion des installations, la logistique et les services d'entreprise. Conçue spécifiquement pour les organisations qui dépendent des travailleurs de première ligne ou des équipes inter-fonctionnelles, HandyQServe aide à réduire les frais généraux manuels, éliminer les redondances et améliorer la visibilité en temps réel des performances de l'équipe. En automatisant les flux de travail de routine et en permettant la prise de décision basée sur les données, la plateforme permet aux petites entreprises et aux grandes entreprises de se concentrer sur les objectifs stratégiques, d'augmenter la productivité et de réaliser des économies de coûts grâce à des solutions évolutives et flexibles.",
+        overview_text: "HandyQServe est une plateforme intelligente et technologique d'optimisation des tâches et de la main-d'œuvre conçue pour rationaliser les opérations des organisations basées sur les services et axées sur les projets. Notre solution permet aux entreprises d'automatiser la planification des tâches, d'optimiser la gestion de la main-d'œuvre et d'améliorer l'efficacité opérationnelle dans un large éventail d'industries, notamment l'hôtellerie, la santé, la fabrication, la chaîne d'approvisionnement, le nettoyage, la gestion des installations, la logistique et les services d'entreprise.",
+        overview_text2: "Conçue spécifiquement pour les organisations qui dépendent des travailleurs de première ligne ou des équipes inter-fonctionnelles, HandyQServe aide à réduire les frais généraux manuels, éliminer les redondances et améliorer la visibilité en temps réel des performances de l'équipe. En automatisant les flux de travail de routine et en permettant la prise de décision basée sur les données, la plateforme permet aux petites entreprises et aux grandes entreprises de se concentrer sur les objectifs stratégiques, d'augmenter la productivité et de réaliser des économies de coûts grâce à des solutions évolutives et flexibles.",
         
         // Mission & Vision
         mission_title: "Énoncé de mission",

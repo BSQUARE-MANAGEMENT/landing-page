@@ -7,6 +7,7 @@
 /* Utility classes (Extension) */
 .border-2 {border-width: 2px !important;}
 .border-3 {border-width: 3px !important;}
+.rounded-md {border-radius: 16px !important;}
 
 .gap-1 {gap: 0.725em;}
 .gap-2 {gap: 1em;}
@@ -359,8 +360,8 @@ button:focus,
 /* Hero Section */
 
 .hero-wrapper {
-    height: 685px;
-    background: url('../images/hero-bg.webp');
+    height: 100vh;
+    background: url('../images/hero-bg.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -369,7 +370,7 @@ button:focus,
 
 .about-hero-wrapper {
     height: 685px;
-    background: url('../images/about-hero-image.webp');
+    background: url('../images/about-hero-image.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -517,7 +518,7 @@ main .about-section .card-1 h2 {
 main .about-section .card-2 {
     background-size: cover;
     background-position: center;
-    background-image: url('../images/male-with-female.webp');
+    background-image: url('../images/user-satisfaction.png');
     background-repeat: no-repeat;
 }
 main .about-section .card-2 .card-content {
@@ -583,21 +584,59 @@ main .about-section .card-3, main .about-section .card-4 {
 /* ---------------------------------------------------------------------------------------- */
 /* Begin Plan Section */
 
-main .plan-section, main .mission-section, main .team-section {
+main .mission-section, main .team-section {
     background-color: var(--dark-blue);
 }
 
-main .plan-section img {
-    margin-top: -30px;
+main .plan-section {
+    height: 785px;
+    background-image: url('../images/why-we-stand-out.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 main .plan-section h1 {
-    line-height: 48px;
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 52px;
     letter-spacing: -6%;
 }
 
+main .plan-section li {
+    font-size: 16px;
+    text-align: left;
+    margin-bottom: 0.5em;
+}
+
+main .plan-section li::before {
+    content: '';
+    background-image: url('../icons/list-icon.svg');
+    background-repeat: no-repeat;
+    background-size: 24px;
+    background-position: center center;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-right: 0.5em;
+    vertical-align: middle;
+}
+
 main .plan-section p {
+    font-size: 18px;
     line-height: 26px;
+    text-align: left;
+}
+
+@media screen and (max-width: 780px) {
+    main .plan-section h1 {
+        font-size: 36px;
+        text-align: left;
+        line-height: 38px;
+    }
+    main .plan-section p {
+        font-size: 16px;
+    }
 }
 
 /* End Plan Section */

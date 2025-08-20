@@ -49,9 +49,10 @@
         flex: 1;
     }
 
-    .hero-wrapper {
+    .hero-wrapper, .about-hero-wrapper {
         background-blend-mode: soft-light;
         background-color: rgba(0, 0, 0, 0.45);
+        height: 80vh;
     }
 
     .hero-content {

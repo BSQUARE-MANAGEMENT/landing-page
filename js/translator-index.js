@@ -4,7 +4,7 @@ const translations = {
         // Navigation
         nav_about: "About Us",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Product",
         nav_download: "Download",
         nav_switch_lang: "Language",
         nav_signup: "Sign Up",
@@ -30,9 +30,8 @@ const translations = {
         card4_text: "Assign and manage job tasks with ease.",
         
         // Plan Section
-        plan_title: "Flexible Plans for Every Business!",
-        plan_text: "Choose a package that fits your needs. Whether you manage a small cleaning team or a large workforce, we have pricing options tailored for you. Scale effortlessly with transparent pricing, no hidden fees, and features that grow with your business.",
-        plan_cta: "Open an account",
+        plan_title: "What Sets Us Apart?",
+        plan_text: "Whether you're managing a cleaning crew, a healthcare unit, or an internal compliance team, HandyQServe gives you control, clarity, and confidence.",
         
         // Offerings
         offer_we: "We Offer",
@@ -100,7 +99,7 @@ const translations = {
         // Navigation
         nav_about: "À propos de nous",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Produit",
         nav_download: "Télécharger",
         nav_switch_lang: "Langue",
         nav_signup: "S'inscrire",
@@ -126,9 +125,8 @@ const translations = {
         card4_text: "Attribuez et gérez les tâches de travail avec facilité.",
         
         // Plan Section
-        plan_title: "Plans flexibles pour chaque entreprise !",
-        plan_text: "Choisissez un forfait qui répond à vos besoins. Que vous gériez une petite équipe de nettoyage ou une grande main-d'œuvre, nous avons des options de tarification adaptées à vous. Évoluez sans effort avec une tarification transparente, sans frais cachés, et des fonctionnalités qui grandissent avec votre entreprise.",
-        plan_cta: "Ouvrir un compte",
+        plan_title: "Qu'est-ce qui nous distingue?",
+        plan_text: "Que vous gériez une équipe de nettoyage, une unité de soins de santé ou une équipe de conformité interne, HandyQServe vous donne contrôle, clarté et confiance.",
         
         // Offerings
         offer_we: "Nous offrons",

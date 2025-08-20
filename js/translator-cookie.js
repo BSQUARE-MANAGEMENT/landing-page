@@ -3,7 +3,7 @@ const translations = {
     en: {
         nav_about: "About Us",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Product",
         nav_download: "Download",
         nav_switch_lang: "Language",
         nav_admin: "For Admin",
@@ -49,7 +49,7 @@ const translations = {
     fr: {
         nav_about: "À propos de nous",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Produit",
         nav_download: "Télécharger",
         nav_switch_lang: "Langue",
         nav_admin: "Pour l'administrateur",

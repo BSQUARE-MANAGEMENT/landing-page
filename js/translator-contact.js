@@ -7,7 +7,7 @@ const translations = {
         // Navigation (reusing from main)
         nav_about: "About Us",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Product",
         nav_download: "Download",
         nav_switch_lang: "Language",
         nav_signup: "Sign Up",
@@ -76,7 +76,7 @@ const translations = {
         // Navigation
         nav_about: "À propos de nous",
         nav_faq: "FAQ",
-        nav_services: "Services",
+        nav_services: "Produit",
         nav_download: "Télécharger",
         nav_switch_lang: "Langue",
         nav_signup: "S'inscrire",
