@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HandyQServe - About Us</title>
+
+    <!-- Bootstrap-Style-link -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Aos-Style-link -->
+    <link rel="stylesheet" href="css/aos.css">
+    <!-- Coustome-Style-link -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+    <!-- Responsive-Style-link -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Cookie Policy -->
+    <link rel="stylesheet" href="css/cookie.css">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="icons/favicon.svg" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')" class="lang-btn" id="btn-en" class="active">EN</button>
+    </div>
+
+    <!-- Page-wrapper-Start -->
+    <div class="page_wrapper">
+
+    <!-- Preloader -->
+    <div id="preloader">
+      <div id="loader"></div>
+    </div>
+
+    <div class="container-fluid product-hero-wrapper p-4">
+        <div class="d-md-flex justify-content-center align-items-center px-md-3 gap-2">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="w-100 header-navbar">
+                    <div class="col-lg-12">
+                        <ul class="nav-links d-flex align-items-center justify-content-between gap-3">
+                            <div class="logo">
+                                <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo" aria-label="HandyQServe Home"></a>
+                            </div>
+                            <li><a href="./about.html" data-translate="nav_about">About Us</a></li>
+                            <li><a href="./index.html#faq" data-translate="nav_faq">FAQ</a></li>
+                            <li><a href="./product.html" data-translate="nav_services">Product</a></li>
+                            <li><a href="./download.html" data-translate="nav_download">Download</a></li>
+                            <li class="btn btn-primary request-demo">
+                                <a href="#" class="text-white" data-translate="nav_signup">Sign Up</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <button
+                    class="navbar-toggler btn btn-secondary border-3 border-dark"
+                    data-toggle="collapse"
+                    data-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="true"
+                    aria-label="Toggle navigation"
+                    style="background-color: #505050; border-radius: 12px;"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </nav>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav d-flex align-items-center">
+                    <li class="nav-item">
+                        <a href="./about.html" class="nav-link" data-translate="nav_about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./index.html#faq" class="nav-link" data-translate="nav_faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./product.html" class="nav-link" data-translate="nav_services">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./download.html" class="nav-link" data-translate="nav_download">Download</a>
+                    </li>
+                    <li class="nav-item flex justify-content-between pt-3 pb-3" onclick="currentLanguage == 'en' ? switchLanguage('fr') : switchLanguage('en')">
+                        <a href="#" class="text-white" data-translate="nav_switch_lang">Language</a>
+                        <span id="lang-flag" class="float-right"></span>
+                    </li>
+                </ul>
+            </div>
+            <button class="btn border-3 border-dark d-none d-md-flex text-white" style="background-color: #505050; border-radius: 12px;" data-translate="nav_admin">
+                For Admin
+            </button>
+        </div>
+
+        <div class="container hero-content">
+            <h2 class="" data-translate="hero_title">A Smarter Way to Manage Service Delivery</h2>
+            <p data-translate="hero_subtitle" class="text-dark">Simplify scheduling, tracking, and management for your business operations.</p>
+        </div>
+    </div>
+
+    <main>
+        <div class="row product">
+            <div class="container">
+                <div class="col-md-12 d-md-flex gap-4 py-4 my-4">
+                    <div class="col-md-6">
+                        <h1 data-translate="description_title fw-5" class="heading">Feature Description</h1>
+                    </div>
+                    <div class="col-md-6 text-content d-flex flex-column align-items-md-start">
+                        <p data-translate="description_text">
+                            Our intuitive interface makes it easy for admin and employees alike to navigate the software and access the information they need.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+            <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <!-- Smart Task Scheduling -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-pink p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Smart Task Scheduling</h3>
+                                <p class="mb-0">AI-driven capability to assign tasks intelligently using staff availability, proximity, service priorities, and historical data to optimize timely delivery and team utilization.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Real-Time Monitor -->
+                    <div class="col-lg-8 col-md-6 mb-4">
+                        <div class="feature-card bg-purple p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Real-Time Monitor</h3>
+                                <p class="mb-0">Centralized dashboard to track task progress, staff location, SLA compliance, and team performance metrics across locations in real-time.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Workflows -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-blue p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Custom Workflows</h3>
+                                <p class="mb-0">Build operational workflows tailored to your processes—aligned with industry standards, compliance rules, and organizational needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile App for Teams (Tall card) -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-coral p-4 d-flex flex-column justify-content-between" style="min-height: 420px;">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Mobile App for Teams</h3>
+                                <p class="mb-0">Empowers field teams and internal staff with mobile access to task updates, time logging, communication tools, and offline functionality.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Role-Based Access -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-green p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Role-Based Access</h3>
+                                <p class="mb-0">Streamlined experience for staff and managers only—ensuring task focus and delivery efficiency without unnecessary client-facing interfaces.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scalable Architecture -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-yellow p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Scalable Architecture</h3>
+                                <p class="mb-0">Supports multi-site, multi-team coordination with adjustable plans and deployment options for SMEs, enterprises, and public sector organizations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI-Driven Automation -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-indigo p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">AI-Driven Automation</h3>
+                                <p class="mb-0">Uses historical data, workflow logic, and staff profiles to assign and time-box tasks—enhancing accountability and reducing redundancies.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Time-Boxed Execution & Metrics -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-purple p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">Time-Boxed Execution & Metrics</h3>
+                                <p class="mb-0">Tracks task durations, escalations, and resolution trends—allowing management to proactively intervene and improve service performance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HR & Compliance Integration -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="feature-card bg-cyan p-4 h-100 d-flex flex-column justify-content-between">
+                            <div class="feature-icon"></div>
+                            <div>
+                                <h3 class="h4 font-weight-bold mb-3">HR & Compliance Integration</h3>
+                                <p class="mb-0">Plug into onboarding, compliance, and audit tools.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who Its For -->
+         <div class="row my-5">
+            <div class="container">
+                <div class="col-md-12 d-md-flex gap-4 py-4 my-4">
+                    <div class="col-md-5">
+                        <h1 data-translate="who_its_for_title" class="heading">Who It's For</h1>
+                        <ul>
+                            <li>Service-based Organization</li>
+                            <li>Project Teams and Departments</li>
+                            <li>Public Sector (Government)</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-7">
+                        <img src="./images/chat-messages.webp" alt="chat messages">
+                    </div>
+                </div>
+            </div>
+         </div>
+
+         <!-- Use Cases -->
+          <section class="py-5 p-4 p-md-0">
+            <div class="container">
+                <!-- Section Title -->
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h1 class="heading">Industry Use Cases</h1
+                    </div>
+                </div>
+
+                <!-- Use Cases Grid -->
+                <div class="row my-5">
+                    <!-- Hospitality -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-danger rounded-md">
+                            <h5 class="use-case-title mb-3">Hospitality</h5>
+                            <p class="use-case-description mb-0">Housekeeping, maintenance, shift management and guest service coordination across multi-location facilities.</p>
+                        </div>
+                    </div>
+
+                    <!-- Healthcare -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-primary rounded-md">
+                            <h5 class="use-case-title mb-3">Healthcare</h5>
+                            <p class="use-case-description mb-0">Shift planning, performance tracking, compliance monitoring.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cleaning Services -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-success rounded-md">
+                            <h5 class="use-case-title mb-3">Cleaning Services</h5>
+                            <p class="use-case-description mb-0">Site-based task monitoring, performance tracking, shift management and field updates for residential, commercial, and institutional cleaning teams.</p>
+                        </div>
+                    </div>
+
+                    <!-- Facility Management -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-info rounded-md">
+                            <h5 class="use-case-title mb-3">Facility Management</h5>
+                            <p class="use-case-description mb-0">SLA tracking, audit logging, real-time monitoring, multi-site control and service execution across real estate, public, and healthcare buildings.</p>
+                        </div>
+                    </div>
+
+                    <!-- Manufacturing -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-warning rounded-md">
+                            <h5 class="use-case-title mb-3">Manufacturing</h5>
+                            <p class="use-case-description mb-0">Routine task allocation, performance monitoring, maintenance scheduling.</p>
+                        </div>
+                    </div>
+
+                    <!-- Government -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-default rounded-md">
+                            <h5 class="use-case-title mb-3">Government</h5>
+                            <p class="use-case-description mb-0">Workforce oversight, compliance visibility, project coordination.</p>
+                        </div>
+                    </div>
+
+                    <!-- Supply Chain -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-dark rounded-md">
+                            <h5 class="use-case-title mb-3">Supply Chain</h5>
+                            <p class="use-case-description mb-0">Warehouse ops, logistics coordination, task scheduling, logistics delivery in real time.</p>
+                        </div>
+                    </div>
+
+                    <!-- Corporate Organizations -->
+                    <div class="col-12 col-md-6 mb-4">
+                        <div class="use-case-card p-4 h-100 border border-danger rounded-md">
+                            <h5 class="use-case-title mb-3">Corporate Organizations</h5>
+                            <p class="use-case-description mb-0">Enabling large enterprises, administrative teams, and corporate operations units to manage internal tasks, cross-departmental projects, and recurring services with real-time visibility and scalable coordination tools.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Section -->
+         <div class="row download-section my-5" id="download">
+            <div class="container">
+                <div class="col-12 card">
+                    <div class="card-content">
+                        <h2 data-translate="download_title">Get the App for Managing your Staff</h2>
+                        <p data-translate="download_text">Download our mobile app to stay connected and access all features on the go. Get started today!</p>
+
+                        <div class="d-flex gap-2">
+                            <img src="./images/play-store.png" alt="Download on Google Play" aria-label="Download on Google Play">
+                            <img src="./images/app-store.png" alt="Download on App Store" aria-label="Download on App Store">
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+    </main>
+
+    <!-- go top button -->
+    <div class="scroll_to_top">
+        <span><img src="icons/scroll-to-top.svg" alt="Scroll to top" aria-label="Scroll to top"></span>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="row text-white p-4 banner">
+                <div class="col-lg-12 d-md-flex justify-content-between">
+                    <div>
+                        <p data-translate="footer_newsletter">Newsletter</p>
+                        <p data-translate="footer_newsletter_text">Be the first one to know about discounts, offers and events</p>
+                    </div>
+                    <label for="newsletter-email" class="sr-only" data-translate="footer_email_label">Email address</label>
+                    <input type="email" id="newsletter-email" class="" data-translate-placeholder="footer_email_placeholder" placeholder="Enter your email" aria-label="Enter your email for newsletter">
+                </div>
+            </div>
+
+            <div class="row links mt-5">
+                <div class="col-md-3">
+                    <div class="d-flex flex-column align-items-start">
+                        <h4 data-translate="footer_company">Company</h4>
+                        <p><a href="./about.html" data-translate="footer_about">About Us</a></p>
+                        <p data-translate="footer_careers">Careers</p>
+                        <p data-translate="footer_blog">Blog</p>
+                        <p data-translate="footer_press">Press</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="d-flex flex-column align-items-start">
+                        <h4 data-translate="footer_community">Community</h4>
+                        <p data-translate="footer_refer">Refer a Brand</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="d-flex flex-column align-items-start">
+                        <h4 data-translate="footer_support">Support</h4>
+                        <p><a href="./contact-us.html" data-translate="footer_help">Help Center</a></p>
+                        <p><a href="./contact-us.html" data-translate="footer_contact">Contact Us</a></p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="d-flex flex-column align-items-start">
+                        <h4 data-translate="footer_legal">Legal</h4>
+                        <p><a href="./privacy-policy.html" data-translate="footer_privacy">Privacy</a></p>
+                        <p><a href="./terms-and-conditions.html" data-translate="footer_terms">Terms of Service</a></p>
+                        <p role="button" onclick="showCookieWidget()" data-translate="footer_cookies">Cookies</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr />
+
+            <div class="row mt-4">
+                <div class="col-lg-12 text-center">
+                    <p data-translate="footer_copyright">&copy; 2025 HandyQServe. All rights reserved.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookieOverlay" class="cookie-overlay hidden">
+        <div class="cookie-widget">
+            <div class="cookie-title">
+                <span class="cookie-emoji" aria-hidden="true">🍪</span>
+                <span data-translate="cookie_title">This website uses cookies</span>
+            </div>
+            
+            <div class="cookie-description">
+                <span data-translate="cookie_description">Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our</span>
+                <a href="#" class="cookie-link" aria-label="Read our Cookie Policy" data-translate="cookie_policy">Cookie Policy.</a>
+            </div>
+            
+            <div class="cookie-settings-title" data-translate="cookie_settings">Change cookie settings</div>
+            
+            <div class="cookie-option">
+                <div class="cookie-option-label">
+                    <div class="custom-checkbox checked disabled">
+                        <input type="checkbox" checked disabled aria-checked="true" aria-disabled="true">
+                    </div>
+                    <span data-translate="cookie_analytical">Analytical</span>
+                </div>
+                <div class="cookie-option-description" data-translate="cookie_analytical_desc">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-option">
+                <div class="custom-checkbox" data-type="external-media">
+                    <input type="checkbox" id="externalMedia" aria-checked="false" aria-label="Allow external media cookies">
+                </div>
+                <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                    <span data-translate="cookie_external">External media</span>
+                </div>
+                <div class="cookie-option-description" data-translate="cookie_external_desc">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-option">
+                <div class="custom-checkbox checked" data-type="marketing">
+                    <input type="checkbox" id="marketing" checked aria-checked="true" aria-label="Allow marketing cookies">
+                </div>
+                <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
+                    <span data-translate="cookie_marketing">Marketing</span>
+                </div>
+                <div class="cookie-option-description" data-translate="cookie_marketing_desc">
+                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
+                </div>
+            </div>
+            
+            <div class="cookie-buttons">
+                <button class="btn btn-decline" onclick="declineCookies()" aria-label="Decline cookies" data-translate="cookie_decline">Decline cookies</button>
+                <button class="btn btn-accept" onclick="acceptCookies()" aria-label="Accept all cookies" data-translate="cookie_accept">Accept all cookies</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jquery-js-Link -->
+    <script src="js/jquery.js"></script>
+    <!-- bootstrap-js-Link -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- aos-js-Link -->
+    <script src="js/aos.js"></script>
+    <!-- main-js-Link -->
+    <script src="js/main.js"></script>
+    <!-- cookie-js-Link -->
+    <script src="js/cookie.js"></script>
+    <!-- Translation System -->
+    <script src="js/translator-product.js"></script>
+    
+</body>
+</html>

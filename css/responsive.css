@@ -49,7 +49,7 @@
         flex: 1;
     }
 
-    .hero-wrapper, .about-hero-wrapper {
+    .hero-wrapper, .about-hero-wrapper, .product-hero-wrapper {
         background-blend-mode: soft-light;
         background-color: rgba(0, 0, 0, 0.45);
         height: 80vh;
@@ -88,11 +88,12 @@
 
     main .header h1 {
         font-size: 32px;
-        line-height: 30px;
+        line-height: 36px;
     }
 
     main .header p {
-        line-height: 24px;
+        line-height: 24px !important;
+        text-align: justify !important;
     }
 
     main .about-section .card {

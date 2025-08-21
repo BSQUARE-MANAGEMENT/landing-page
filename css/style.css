@@ -376,6 +376,16 @@ button:focus,
     background-size: cover;
     background-attachment: fixed;
 }
+
+.product-hero-wrapper {
+    height: 785px;
+    background: url('../images/devices-mock.webp');
+    background-position: center right 20px;
+    background-repeat: no-repeat;
+    background-size: auto;
+    /* background-attachment: fixed; */
+}
+
 .hero-content {
     position: relative;
     top: 20%;
@@ -454,7 +464,7 @@ button:focus,
 /* Begin About Section */
 
 main .about-section {
-    margin: 6rem auto;
+    margin: 5rem auto;
 }
 
 main .header h1 {
@@ -468,7 +478,7 @@ main .header p {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 40px;
+    line-height: 32px;
 }
 
 main .about-section .card-content {
@@ -590,7 +600,7 @@ main .mission-section, main .team-section {
 
 main .plan-section {
     height: 785px;
-    background-image: url('../images/why-we-stand-out.png');
+    background-image: url('../images/why-we-stand-out.webp');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
