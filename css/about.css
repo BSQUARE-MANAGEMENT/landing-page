@@ -41,6 +41,7 @@ main .core-values-section h2 {
 
 main .core-values-section p {
     font-size: 18px;
+    margin-top: 1em;
 }
 
 main .core-values-section .card {
@@ -76,6 +77,16 @@ main .core-values-section .efficiency {
     background-position: top -20px right 0px;
     border-radius: 16px;
     padding: 2rem;
+}
+
+main .core-values-section .innovation, main .core-values-section .integrity {
+    background-color: var(--light-blue);
+    border-radius: 16px;
+    padding: 3rem 3rem 0;
+}
+
+main .core-values-section .innovation .card-content, main .core-values-section .integrity .card-content {
+    max-width: 100%;
 }
 
 main .core-values-section .efficiency .card-content {
@@ -134,6 +145,7 @@ main .team-section {
 
     main .core-values-section p {
         font-size: 16px;
+        line-height: 22px;
     }
     
     main .core-values-section .card {
