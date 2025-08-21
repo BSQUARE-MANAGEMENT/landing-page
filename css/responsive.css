@@ -182,6 +182,50 @@
 
 
     /* ---------------------------------------------------------------------------- */
+    .testimonial-section .header p, .faq-section .header p {
+        max-width: 90%;
+        text-align: center !important;
+        line-height: 18px !important;
+    }
+    .custom-carousel-container {
+        padding: 0 50px;
+        height: 380px;
+    }
+
+    .testimonial-card {
+        width: 260px;
+        height: 320px;
+    }
+
+    .testimonial-card.position-center {
+        width: 300px; /* Wider center card on mobile */
+    }
+
+    .testimonial-card.position-left {
+        left: -40px;
+        transform: scale(0.78);
+    }
+
+    .testimonial-card.position-right {
+        right: -40px;
+        transform: scale(0.78);
+    }
+
+    .carousel-nav {
+        width: 40px;
+        height: 40px;
+    }
+
+    .carousel-nav.prev {
+        left: 10px;
+    }
+
+    .carousel-nav.next {
+        right: 10px;
+    }
+
+
+    /* ---------------------------------------------------------------------------- */
     main .download-section .card {
         background-blend-mode: soft-light;
     }
@@ -219,7 +263,30 @@
     
 }
 
-@media screen and (max-width:640px) {
+@media screen and (max-width:576px) {
+    .custom-carousel-container {
+        padding: 0 30px;
+        height: 350px;
+    }
+
+    .testimonial-card {
+        width: 240px;
+        height: 300px;
+    }
+
+    .testimonial-card.position-center {
+        width: 280px; /* Wider center card on small mobile */
+    }
+
+    .testimonial-card.position-left {
+        left: -80px;
+        transform: scale(0.7);
+    }
+
+    .testimonial-card.position-right {
+        right: -80px;
+        transform: scale(0.7);
+    }
 }
 
 @media (min-width: 640px) {

@@ -705,14 +705,187 @@ main .offerings-section .innovation {
 /* End Offerings Section */
 
 /* ---------------------------------------------------------------------------------------- */
+/* Begin Testimonial Section */
+.testimonial-section {
+    background-color: #F9FAF9;
+    background-size: cover;
+    background-image: url('../images/testimonial-bg.png');
+    background-repeat: no-repeat;
+    background-position: left 0px top 0px;
+}
+.testimonial-section .header p, .faq-section .header p {
+    max-width: 50%;
+    text-align: center;
+    font-size: 16px;
+    line-height: 20px;
+    color: #5E5F6E;
+}
+
+.custom-carousel-container {
+    position: relative;
+    height: 400px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 100px;
+    overflow: visible;
+}
+
+.carousel-track {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.testimonial-card {
+    position: absolute;
+    width: 300px;
+    height: 350px;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: pointer;
+}
+
+.testimonial-card .card {
+    height: 100%;
+    border: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 1rem !important;
+}
+
+/* Card positions */
+.testimonial-card.position-left {
+    left: -60px;
+    z-index: 1;
+    transform: scale(0.82);
+    opacity: 0.6;
+}
+
+.testimonial-card.position-left .card-text {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.testimonial-card.position-center {
+    left: 50%;
+    transform: translateX(-50%) scale(1);
+    z-index: 3;
+    opacity: 1;
+    width: 600px;
+}
+
+.testimonial-card.position-center .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.testimonial-card.position-center .card-text {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.testimonial-card.position-right {
+    right: -60px;
+    z-index: 1;
+    transform: scale(0.82);
+    opacity: 0.6;
+}
+
+.testimonial-card.position-right .card-text {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Hidden positions for smooth transitions */
+.testimonial-card.position-hidden-left {
+    left: -400px;
+    z-index: 0;
+    transform: scale(0.7);
+    opacity: 0;
+}
+
+.testimonial-card.position-hidden-left .card-text {
+    opacity: 0;
+}
+
+.testimonial-card.position-hidden-right {
+    right: -400px;
+    z-index: 0;
+    transform: scale(0.7);
+    opacity: 0;
+}
+
+.testimonial-card.position-hidden-right .card-text {
+    opacity: 0;
+}
+
+/* Enhanced hover effect for center card */
+.testimonial-card.position-center .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Side cards hover effect */
+.testimonial-card.position-left .card:hover,
+.testimonial-card.position-right .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation buttons */
+.carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+.carousel-nav:hover {
+    background-color: #2584F8;
+    color: white;
+    box-shadow: 0 6px 20px rgba(37, 132, 248, 0.3);
+}
+
+.carousel-nav.prev {
+    left: 20px;
+}
+
+.carousel-nav.next {
+    right: 20px;
+}
+
+.carousel-nav img {
+    width: 20px;
+    height: 20px;
+    transition: filter 0.3s ease;
+}
+
+.carousel-nav:hover img {
+    filter: brightness(0) invert(1);
+}
+
+/* End Testimonial Section */
+
+/* ---------------------------------------------------------------------------------------- */
 /* Begin FAQ Section */
 
 main .faq .accordion {
     align-self: center;
-  padding-top: 10px;
-  padding-bottom: 6px;
-  margin: 0 auto 3em;
-  max-width: 80%;
+    padding-top: 10px;
+    padding-bottom: 6px;
+    margin: 0 auto 3em;
+    max-width: 80%;
 }
 
 main .faq .card {
