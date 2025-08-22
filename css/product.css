@@ -6,7 +6,7 @@ main .heading {
 .feature-card {
     border-radius: 1.5rem;
     color: white;
-    min-height: 280px;
+    min-height: 260px;
     position: relative;
     transition: transform 0.3s ease;
 }
@@ -38,6 +38,26 @@ main .heading {
 .bg-yellow { background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%); }
 .bg-indigo { background: linear-gradient(135deg, #6610f2 0%, #520dc2 100%); }
 .bg-cyan { background: linear-gradient(135deg, #17a2b8 0%, #138496 100%); }
+
+.card-1 {grid-area: card_1;}
+.card-2 {grid-area: card_2;}
+.card-3 {grid-area: card_3;}
+.card-4 {grid-area: card_4;}
+.card-5 {grid-area: card_5;}
+.card-6 {grid-area: card_6;}
+.card-7 {grid-area: card_7;}
+.card-8 {grid-area: card_8;}
+.card-9 {grid-area: card_9;}
+.features-section .row {
+    display: grid;
+    grid-gap: 1rem;
+    grid-template-areas:
+    "card_1 card_2 card_2"
+    "card_1 card_4 card_5"
+    "card_3 card_4 card_6"
+    "card_7 card_8 card_9";
+}
+
 
 @media screen and (max-width:767px) {
     .hero-content h2 {
