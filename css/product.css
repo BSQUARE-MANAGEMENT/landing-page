@@ -30,14 +30,14 @@ main .heading {
     transform: translate(-50%, -50%);
     font-weight: bold;
 }
-.bg-pink { background: linear-gradient(135deg, #e53e5a 0%, #d63384 100%); }
-.bg-purple { background: linear-gradient(135deg, #6f42c1 0%, #5a2d91 100%); }
-.bg-blue { background: linear-gradient(135deg, #007bff 0%, #0056b3 100%); }
-.bg-coral { background: linear-gradient(135deg, #fd7e14 0%, #e8590c 100%); }
-.bg-green { background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%); }
-.bg-yellow { background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%); }
-.bg-indigo { background: linear-gradient(135deg, #6610f2 0%, #520dc2 100%); }
-.bg-cyan { background: linear-gradient(135deg, #17a2b8 0%, #138496 100%); }
+.bg-pink { background: #E03D5C; }
+.bg-purple { background: #5A06FF; }
+.bg-blue { background: #0464FF; }
+.bg-coral { background: #ED605A; }
+.bg-green { background: #3FBF89;; }
+.bg-yellow { background: #E1AB12; }
+.bg-indigo { background: #5A06FF; }
+.bg-cyan { background: #0464FF; }
 
 @media screen and (max-width:767px) {
     .hero-content h2 {
