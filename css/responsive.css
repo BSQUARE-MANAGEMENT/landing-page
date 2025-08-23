@@ -193,21 +193,30 @@
     }
 
     .testimonial-card {
-        width: 260px;
+        width: 320px;
         height: 320px;
     }
 
-    .testimonial-card.position-center {
-        width: 300px; /* Wider center card on mobile */
+    .testimonial-card.position-center .card-body {
+        justify-content: space-between !important;
+    }
+
+    .testimonial-card .card-body {
+        padding: 1rem !important;
+    }
+
+    .testimonial-card .card-text {
+        font-size: 13px;
+        margin: 0;
     }
 
     .testimonial-card.position-left {
-        left: -40px;
+        left: -50px;
         transform: scale(0.78);
     }
 
     .testimonial-card.position-right {
-        right: -40px;
+        right: -50px;
         transform: scale(0.78);
     }
 
@@ -272,10 +281,6 @@
     .testimonial-card {
         width: 240px;
         height: 300px;
-    }
-
-    .testimonial-card.position-center {
-        width: 280px; /* Wider center card on small mobile */
     }
 
     .testimonial-card.position-left {

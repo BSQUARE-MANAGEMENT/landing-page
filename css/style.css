@@ -721,6 +721,7 @@ main .offerings-section .innovation {
     color: #5E5F6E;
 }
 
+/* Custom carousel styles */
 .custom-carousel-container {
     position: relative;
     height: 400px;
@@ -738,7 +739,7 @@ main .offerings-section .innovation {
 
 .testimonial-card {
     position: absolute;
-    width: 300px;
+    width: 600px;
     height: 350px;
     transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     cursor: pointer;
@@ -770,7 +771,6 @@ main .offerings-section .innovation {
     transform: translateX(-50%) scale(1);
     z-index: 3;
     opacity: 1;
-    width: 600px;
 }
 
 .testimonial-card.position-center .card-body {
