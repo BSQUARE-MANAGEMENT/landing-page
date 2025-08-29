@@ -52,7 +52,6 @@
     .hero-wrapper, .about-hero-wrapper, .product-hero-wrapper {
         background-blend-mode: soft-light;
         background-color: rgba(0, 0, 0, 0.45);
-        height: 80vh;
     }
 
     .hero-content {
