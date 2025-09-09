@@ -145,7 +145,7 @@ const translations = {
         footer_legal: "Légal",
         footer_privacy: "Confidentialité",
         footer_terms: "Conditions de service",
-        footer_cookies: "Cookies",
+        footer_cookies: "Témoins",
         footer_copyright: "© 2025 HandyQServe. Tous droits réservés.",
         // Cookie widget translations
         cookie_title: "Ce site utilise des cookies",

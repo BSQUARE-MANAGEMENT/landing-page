@@ -35,6 +35,10 @@ const translations = {
         efficiency_text: "We focus on automating processes that drive operational efficiency and deliver measurable results for our customers.",
         customer_title: "Customer-Centricity",
         customer_text: "Our customers are at the core of everything we do. We listen, understand, and build solutions that solve their most pressing challenges.",
+        innovation_title: "Innovation",
+        innovation_text: "We are committed to continuously evolving our platform with cutting-edge technologies that anticipate the future needs of service industries.",
+        integrity_title: "Integrity",
+        integrity_text: "We operate with transparency, honesty, and ethical business practices in every aspect of our company.",
         
         // Team Section
         team_title: "The Minds Powering Our Success",
@@ -114,6 +118,10 @@ const translations = {
         efficiency_text: "Nous nous concentrons sur l'automatisation des processus qui stimulent l'efficacité opérationnelle et livrent des résultats mesurables pour nos clients.",
         customer_title: "Centricité client",
         customer_text: "Nos clients sont au cœur de tout ce que nous faisons. Nous écoutons, comprenons et construisons des solutions qui résolvent leurs défis les plus pressants.",
+        innovation_title: "Innovation",
+        innovation_text: "Nous nous engageons à faire évoluer notre plateforme en permanence avec des technologies de pointe qui anticipent les besoins futurs des industries de services.",
+        integrity_title: "Intégrité",
+        integrity_text: "Nous opérons avec transparence, honnêteté et pratiques commerciales éthiques dans tous les aspects de notre entreprise.",
         
         // Team Section
         team_title: "Les esprits qui alimentent notre succès",
@@ -141,7 +149,7 @@ const translations = {
         footer_legal: "Légal",
         footer_privacy: "Confidentialité",
         footer_terms: "Conditions de service",
-        footer_cookies: "Cookies",
+        footer_cookies: "Témoins",
         footer_copyright: "© 2025 HandyQServe. Tous droits réservés.",
         
         // Cookie Section

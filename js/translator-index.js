@@ -30,8 +30,14 @@ const translations = {
         card4_text: "Assign and manage job tasks with ease.",
         
         // Plan Section
+        plan_header: "Feature Packed",
         plan_title: "What Sets Us Apart?",
         plan_text: "Whether you're managing a cleaning crew, a healthcare unit, or an internal compliance team, HandyQServe gives you control, clarity, and confidence.",
+        feature_1: "Real-time Communication",
+        feature_2: "Real-time Dashboard",
+        feature_3: "AI-Powered",
+        feature_4: "Customizable Workflows",
+        feature_5: "Get Your Problems Solved Today!",
         
         // Offerings
         offer_we: "We Offer",
@@ -40,6 +46,17 @@ const translations = {
         accessibility_text: "Making management services easy to access and use for businesses.",
         innovation_title: "Innovation",
         innovation_text: "Continuously developing cutting-edge management technologies.",
+
+        // Testimonials Section
+        testimonial_button: "People say this about us",
+        testimonial_title: "Wall of Love",
+        testimonial_subtitle: "Our clients share how working with us transformed their businesses, streamlined their operations, and brought their visions to life.",
+        testimonial_1: `"I had a top-notch experience with HandyQServe! The efficiency and affordability of their services are unmatched. The accuracy and convenience in staff management and compliance were impressive."`,
+        testimonial_2: `"HandyQServe has revolutionized how we manage our hotel staff. The automated scheduling and real-time communication features have improved our operational efficiency by 40%."`,
+        testimonial_3: `"The compliance monitoring and automated reporting features have saved us countless hours. Our team can now focus on delivering quality service instead of paperwork."`,
+        testimonial_4: `"Game-changer for our cleaning operations! The smart scheduling and performance tracking have helped us maintain consistent service quality across all our locations."`,
+        testimonial_5: `"The platform's AI-powered workforce optimization has streamlined our patient care coordination. Staff assignments are now more efficient and transparent."`,
+        testimonial_6: `"HandyQServe has improved our government department's service delivery. The real-time dashboard and automated timesheets have increased accountability significantly."`,
         
         // FAQ Section
         faq_button: "FAQ",
@@ -59,6 +76,10 @@ const translations = {
         // Download Section
         download_title: "Get the App for Managing your Staff",
         download_text: "Download our mobile app to stay connected and access all features on the go. Get started today!",
+
+        // Affiliations / Members Of Section
+        affiliate_title: "Affiliations / Members Of",
+        partner_title: "Partners & Clients",
         
         // Footer
         footer_newsletter: "Newsletter",
@@ -125,8 +146,14 @@ const translations = {
         card4_text: "Attribuez et gérez les tâches de travail avec facilité.",
         
         // Plan Section
+        plan_header: "Riche en fonctionnalités",
         plan_title: "Qu'est-ce qui nous distingue?",
         plan_text: "Que vous gériez une équipe de nettoyage, une unité de soins de santé ou une équipe de conformité interne, HandyQServe vous donne contrôle, clarté et confiance.",
+        feature_1: "Communication en temps réel",
+        feature_2: "Tableau de bord en temps réel",
+        feature_3: "Propulsé par l'IA",
+        feature_4: "Flux de travail personnalisables",
+        feature_5: "Faites résoudre vos problèmes aujourd'hui!",
         
         // Offerings
         offer_we: "Nous offrons",
@@ -135,6 +162,17 @@ const translations = {
         accessibility_text: "Rendre les services de gestion faciles d'accès et d'utilisation pour les entreprises.",
         innovation_title: "Innovation",
         innovation_text: "Développement continu de technologies de gestion de pointe.",
+
+        // Testimonials Section
+        testimonial_button: "Les gens disent ça de nous",
+        testimonial_title: "Mur de l'amour",
+        testimonial_subtitle: "Nos clients partagent comment travailler avec nous a transformé leurs entreprises, simplifié leurs opérations et donné vie à leurs visions.",
+        testimonial_1: `"J'ai eu une expérience exceptionnelle avec HandyQServe ! L'efficacité et le prix abordable de leurs services sont incomparables. La précision et la simplicité de la gestion du personnel et du respect des règles ont été impressionnantes."`,
+        testimonial_2: `"HandyQServe a révolutionné la gestion de notre personnel hôtelier. Les fonctionnalités de planification automatisée et de communication en temps réel ont amélioré notre efficacité opérationnelle de 40 %."`,
+        testimonial_3: `"Les fonctionnalités de suivi de la conformité et de rapports automatisés nous ont fait gagner un temps précieux. Notre équipe peut maintenant se concentrer sur la qualité de nos services plutôt que sur la paperasse."`,
+        testimonial_4: `"Une révolution pour nos opérations de nettoyage ! La planification intelligente et le suivi du rendement nous ont permis de maintenir une qualité de service constante sur tous nos sites."`,
+        testimonial_5: `"L'optimisation des effectifs grâce à l'IA de la plateforme a simplifié la coordination des soins aux patients. Les affectations du personnel sont maintenant plus efficaces et transparentes."`,
+        testimonial_6: `"HandyQServe a amélioré la prestation de services de notre ministère. Le tableau de bord en temps réel et les feuilles de temps automatisées ont considérablement renforcé la responsabilisation."`,
         
         // FAQ Section
         faq_button: "FAQ",
@@ -154,6 +192,10 @@ const translations = {
         // Download Section
         download_title: "Obtenez l'application pour gérer votre personnel",
         download_text: "Téléchargez notre application mobile pour rester connecté et accéder à toutes les fonctionnalités en déplacement. Commencez dès aujourd'hui !",
+
+        // Affiliations / Members Of Section
+        affiliate_title: "Affiliations / Membres de",
+        partner_title: "Partenaires et clients",
         
         // Footer
         footer_newsletter: "Bulletin d'information",
@@ -173,7 +215,7 @@ const translations = {
         footer_legal: "Légal",
         footer_privacy: "Confidentialité",
         footer_terms: "Conditions de service",
-        footer_cookies: "Cookies",
+        footer_cookies: "Témoins",
         footer_copyright: "© 2025 HandyQServe. Tous droits réservés.",
         
         // Cookie Section
