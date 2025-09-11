@@ -471,14 +471,17 @@ main .header h1 {
     font-size: 48px;
     font-weight: 700;
     line-height: 48px;
-    letter-spacing: -2.4px;
+    letter-spacing: -2px;
+    max-width: 60%;
+    text-align: center;
+    margin-bottom: 0.5em;
 }
 
 main .header p {
-    font-size: 16px;
+    font-size: 18px;
     font-style: normal;
     font-weight: 400;
-    line-height: 32px;
+    line-height: 30px;
 }
 
 main .about-section .card-content {
