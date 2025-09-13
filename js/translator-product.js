@@ -186,9 +186,16 @@ function switchLanguage(lang) {
     localStorage.setItem('preferredLanguage', lang);
     document.documentElement.lang = lang;
     document.querySelector('.lang-btn').textContent = lang === 'en' ? 'FR' : 'EN';
+
     const enFlag = `<img src='./images/GBP-flag.svg' alt='English' class='lang-flag'>`;
     const frFlag = `<img src='./images/EUR-flag.svg' alt='French' class='lang-flag'>`;
+
+    const enChatImg = `<img src='./images/chat-messages.webp' alt='chat messages'>`;
+    const frChatImg = `<img src='./images/chat-messages-fr.webp' alt='messages de chat'>`;
+
     document.getElementById('lang-flag').innerHTML = lang === 'en' ? frFlag : enFlag;
+
+    document.getElementById('chat-messages').innerHTML = lang === 'en' ? enChatImg : frChatImg;
     updatePageContent();
 }
 

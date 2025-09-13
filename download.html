@@ -29,7 +29,7 @@
 
         <!-- Preloader -->
         <div id="preloader">
-        <div id="loader"></div>
+            <div id="loader"></div>
         </div>
 
         <div class="container-fluid p-4">
@@ -41,12 +41,12 @@
                                 <div class="logo">
                                     <a href="./"><img src="images/brand-logo.png" alt="HandyQServe Logo" aria-label="HandyQServe Home"></a>
                                 </div>
-                                <li><a href="./about.html">About Us</a></li>
-                                <li><a href="./index.html#faq">FAQ</a></li>
-                                <li><a href="./product.html">Product</a></li>
-                                <li><a href="./">Download</a></li>
+                                <li><a href="./about.html" data-translate="nav_about">About Us</a></li>
+                                <li><a href="#faq" data-translate="nav_faq">FAQ</a></li>
+                                <li><a href="./product.html" data-translate="nav_services">Product</a></li>
+                                <li><a href="./download.html" data-translate="nav_download" class="text-primary">Download</a></li>
                                 <li class="btn btn-primary request-demo">
-                                    <a href="#" class="text-white">Sign Up</a>
+                                    <a href="#" class="text-white" role="button" aria-label="Sign Up" data-translate="nav_signup">Sign Up</a>
                                 </li>
                             </ul>
                         </div>
@@ -85,7 +85,11 @@
                         </li>
                     </ul>
                 </div>
-                <button class="btn border-3 border-dark d-none d-md-flex text-white" style="background-color: #505050; border-radius: 12px;">
+                <button
+                    class="btn border-3 border-dark d-none d-md-flex text-white"
+                    style="background-color: #505050; border-radius: 12px;"
+                    data-translate="nav_admin"
+                >
                     For Admin
                 </button>
             </div>
@@ -94,10 +98,11 @@
         <main>
             <div class="container">
                 <div class="p-md-5 my-5 bg-white rounded shadow-sm">
-                    <a href="https://app.handyqserve.com" target="_blank" rel="noopener noreferrer">
+                    <a href="https://app.handyqserve.com" target="_blank" rel="noopener noreferrer" id="download-img-link" aria-label="Download HandyQServe">
                         <img src="images/download.webp" alt="Download HandyQServe" class="img-fluid" style="width: 100%; height: auto;">
                     </a>
                 </div>
+            </div>
         </main>
 
         <!-- go top button -->
@@ -110,43 +115,43 @@
                 <div class="row text-white p-4 banner">
                     <div class="col-lg-12 d-md-flex justify-content-between">
                         <div>
-                            <p>Newsletter</p>
-                            <p>Be the first one to know  about discounts, offers and events</p>
+                            <p data-translate="footer_newsletter">Newsletter</p>
+                            <p data-translate="footer_newsletter_text">Be the first one to know about discounts, offers and events</p>
                         </div>
-                        <label for="newsletter-email" class="sr-only">Email address</label>
-                        <input type="email" id="newsletter-email" class="" placeholder="Enter your email" aria-label="Enter your email for newsletter">
+                        <label for="newsletter-email" class="sr-only" data-translate="footer_email_label">Email address</label>
+                        <input type="email" id="newsletter-email" class="" data-translate-placeholder="footer_email_placeholder" placeholder="Enter your email" aria-label="Enter your email for newsletter">
                     </div>
                 </div>
 
                 <div class="row links mt-5">
                     <div class="col-md-3">
                         <div class="d-flex flex-column align-items-start">
-                            <h4>Company</h6>
-                            <p><a href="./about.html">About Us</a></p>
-                            <p>Careers</p>
-                            <p>Blog</p>
-                            <p>Press</p>
+                            <h4 data-translate="footer_company">Company</h4>
+                            <p><a href="./about.html" data-translate="footer_about">About Us</a></p>
+                            <p data-translate="footer_careers">Careers</p>
+                            <p data-translate="footer_blog">Blog</p>
+                            <p data-translate="footer_press">Press</p>
                         </div>
                     </div>
                     <div class="col-md-3">
                         <div class="d-flex flex-column align-items-start">
-                            <h4>Community</h4>
-                            <p>Refer a Brand</p>
+                            <h4 data-translate="footer_community">Community</h4>
+                            <p data-translate="footer_refer">Refer a Brand</p>
                         </div>
                     </div>
                     <div class="col-md-3">
                         <div class="d-flex flex-column align-items-start">
-                            <h4>Support</h4>
-                            <p><a href="./contact-us.html">Help Center</a></p>
-                            <p><a href="./contact-us.html">Contact Us</a></p>
+                            <h4 data-translate="footer_support">Support</h4>
+                            <p><a href="./contact-us.html" data-translate="footer_help">Help Center</a></p>
+                            <p><a href="./contact-us.html" data-translate="footer_contact">Contact Us</a></p>
                         </div>
                     </div>
                     <div class="col-md-3">
                         <div class="d-flex flex-column align-items-start">
-                            <h4>Legal</h4>
-                            <p><a href="./privacy-policy.html">Privacy</a></p>
-                            <p><a href="./terms-and-conditions.html">Terms of Service</a></p>
-                            <p role="button" onclick="showCookieWidget()">Cookies</p>
+                            <h4 data-translate="footer_legal">Legal</h4>
+                            <p><a href="./privacy-policy.html" data-translate="footer_privacy">Privacy</a></p>
+                            <p><a href="./terms-and-conditions.html" data-translate="footer_terms">Terms of Service</a></p>
+                            <p role="button" onclick="showCookieWidget()" data-translate="footer_cookies">Cookies</p>
                         </div>
                     </div>
                 </div>
@@ -155,7 +160,7 @@
 
                 <div class="row mt-4">
                     <div class="col-lg-12 text-center">
-                        <p>&copy; 2025 HandyQServe. All rights reserved.</p>
+                        <p data-translate="footer_copyright">&copy; 2025 HandyQServe. All rights reserved.</p>
                     </div>
 
                 </div>
@@ -166,24 +171,24 @@
             <div class="cookie-widget">
                 <div class="cookie-title">
                     <span class="cookie-emoji" aria-hidden="true">🍪</span>
-                    This website uses cookies
+                    <span data-translate="cookie_title">This website uses cookies</span>
                 </div>
                 
                 <div class="cookie-description">
-                    Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our 
-                    <a href="#" class="cookie-link" aria-label="Read our Cookie Policy">Cookie Policy.</a>
+                    <span data-translate="cookie_description">Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our</span>
+                    <a href="./cookie-policy.html" class="cookie-link" aria-label="Read our Cookie Policy" data-translate="cookie_policy">Cookie Policy.</a>
                 </div>
                 
-                <div class="cookie-settings-title">Change cookie settings</div>
+                <div class="cookie-settings-title" data-translate="cookie_settings">Change cookie settings</div>
                 
                 <div class="cookie-option">
                     <div class="cookie-option-label">
                         <div class="custom-checkbox checked disabled">
                             <input type="checkbox" checked disabled aria-checked="true" aria-disabled="true">
                         </div>
-                        Analytical
+                        <span data-translate="cookie_analytical">Analytical</span>
                     </div>
-                    <div class="cookie-option-description">
+                    <div class="cookie-option-description" data-translate="cookie_analytical_desc">
                         Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
                     </div>
                 </div>
@@ -193,9 +198,9 @@
                         <input type="checkbox" id="externalMedia" aria-checked="false" aria-label="Allow external media cookies">
                     </div>
                     <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
-                        External media
+                        <span data-translate="cookie_external">External media</span>
                     </div>
-                    <div class="cookie-option-description">
+                    <div class="cookie-option-description" data-translate="cookie_external_desc">
                         Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
                     </div>
                 </div>
@@ -205,16 +210,16 @@
                         <input type="checkbox" id="marketing" checked aria-checked="true" aria-label="Allow marketing cookies">
                     </div>
                     <div class="cookie-option-label" style="margin-left: 28px; margin-top: -24px;">
-                        Marketing
+                        <span data-translate="cookie_marketing">Marketing</span>
                     </div>
-                    <div class="cookie-option-description">
+                    <div class="cookie-option-description" data-translate="cookie_marketing_desc">
                         Our website use cookies. By continuing, we assume your permission to deploy cookies as detailed in our Cookie Policy.
                     </div>
                 </div>
                 
                 <div class="cookie-buttons">
-                    <button class="btn btn-decline" onclick="declineCookies()" aria-label="Decline cookies">Decline cookies</button>
-                    <button class="btn btn-accept" onclick="acceptCookies()" aria-label="Accept all cookies">Accept all cookies</button>
+                    <button class="btn btn-decline" onclick="declineCookies()" aria-label="Decline cookies" data-translate="cookie_decline">Decline cookies</button>
+                    <button class="btn btn-accept" onclick="acceptCookies()" aria-label="Accept all cookies" data-translate="cookie_accept">Accept all cookies</button>
                 </div>
             </div>
         </div>
@@ -229,6 +234,8 @@
         <script src="js/main.js"></script>
         <!-- cookie-js-Link -->
         <script src="js/cookie.js"></script>
+        <!-- translator-js-Link -->
+         <script src="js/translator-download.js"></script>
         
     </body>
 </html>

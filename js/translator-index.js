@@ -1,4 +1,3 @@
-// Translation data
 const translations = {
     en: {
         // Navigation
